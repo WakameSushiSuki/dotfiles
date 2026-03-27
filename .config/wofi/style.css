@@ -1,0 +1,22 @@
+* {
+	background-color: #0a0a0a;
+	outline-style: none !important;
+	box-shadow: none !important;
+	border: 0px;
+	font-family: "JetBrains Mono", "Fira Code", monospace;
+}
+
+#input {
+	color: #aaaaaa;
+}
+
+#entry:selected {
+    outline: none;
+    border: none;
+    background: transparent;
+}
+
+#text:selected {
+    outline: none;
+    border: none;
+}

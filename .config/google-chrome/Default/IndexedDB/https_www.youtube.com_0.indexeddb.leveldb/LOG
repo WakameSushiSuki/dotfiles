@@ -1,0 +1,10 @@
+2026/03/26-20:48:44.797 90e2 Reusing MANIFEST /home/sushi/.config/google-chrome/Default/IndexedDB/https_www.youtube.com_0.indexeddb.leveldb/MANIFEST-000001
+2026/03/26-20:48:44.798 90e2 Recovering log #29
+2026/03/26-20:48:44.801 90e2 Reusing old log /home/sushi/.config/google-chrome/Default/IndexedDB/https_www.youtube.com_0.indexeddb.leveldb/000029.log 
+2026/03/26-23:05:26.703 90e4 Level-0 table #34: started
+2026/03/26-23:05:26.729 90e4 Level-0 table #34: 1469413 bytes OK
+2026/03/26-23:05:26.731 90e4 Delete type=0 #29
+2026/03/26-23:27:54.003 90cd Compacting 1@1 + 1@2 files
+2026/03/26-23:27:54.008 90cd Generated table #35@1: 964 keys, 119917 bytes
+2026/03/26-23:27:54.009 90cd Compacted 1@1 + 1@2 files => 119917 bytes
+2026/03/26-23:27:54.009 90cd compacted to: files[ 0 0 1 0 0 0 0 ]

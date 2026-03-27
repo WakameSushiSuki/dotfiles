@@ -1,0 +1,1 @@
+import{f as t,h as r}from"./Analytics-CHMgXC4A.js";const s={setup(){const s=t();return()=>{var t;return r("style",null==(t=s.default()[0])?void 0:t.text)}}};export{s as v};

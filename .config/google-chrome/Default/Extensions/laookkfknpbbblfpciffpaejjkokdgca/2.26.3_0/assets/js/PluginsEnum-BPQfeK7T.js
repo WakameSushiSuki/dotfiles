@@ -1,0 +1,1 @@
+var a=(a=>(a.MockData="mockData",a))(a||{});export{a as P};

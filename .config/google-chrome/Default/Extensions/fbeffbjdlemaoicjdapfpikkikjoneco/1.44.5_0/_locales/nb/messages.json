@@ -1,0 +1,355 @@
+{
+   "15min": {
+      "message": "For 15 minutter"
+   },
+   "1hour": {
+      "message": "For 1 time"
+   },
+   "8hours": {
+      "message": "For 8 timer"
+   },
+   "all": {
+      "message": "Alle"
+   },
+   "applySettings": {
+      "message": "Bruk endringer"
+   },
+   "beta": {
+      "message": "Beta"
+   },
+   "betaTooltip": {
+      "message": "Husk at denne tilleggsfunksjonen kan ha feil."
+   },
+   "blogPost": {
+      "message": "blogginnlegg"
+   },
+   "captureCommentConfirm": {
+      "message": "Å poste denne kommentaren kan føre til automatisk demping av kontoen din, noe som midlertidig forhindrer deg fra å kommentere. Vedvarende demping kan resultere i at kontoen din blir blokkert på Scratch. Er du sikker på at du vil poste denne kommentaren?"
+   },
+   "captureCommentError": {
+      "description": "The placeholder is \"Browser Extension Policy\"",
+      "message": "Melding lagt til av Scratch Addons: din kommentar nevner en nettleserutvidelse. $1 oppfordrer Scratchers til å ikke annonsere dem, da Scratch-teamet ikke har vurdert dem for sikkerhet og ikke kan sjekke hver eneste. Vennligst følg den nevnte retningslinjen ved å unngå referanser til nettleserutvidelser når du poster på Scratch."
+   },
+   "captureCommentPolicy": {
+      "message": "Nettleserutvidelsespolitikk"
+   },
+   "captureCommentPostAnyway": {
+      "message": "Post uansett"
+   },
+   "changelog": {
+      "message": "Vis endringslogg"
+   },
+   "clickAllowDescription": {
+      "message": "Klikk \"Tillat\". Scratch Addons vil laste inn på nytt og tilleggene vil begynne å fungere riktig igjen."
+   },
+   "close": {
+      "message": "Lukk"
+   },
+   "codeEditorFeatures": {
+      "message": "Kodeeditor"
+   },
+   "confirmImport": {
+      "message": "Bekreft"
+   },
+   "confirmPreset": {
+      "message": "Vil du laste inn denne forhåndsinnstillingen og overskriv denne utvidelsens gjeldende innstillinger?"
+   },
+   "confirmReset": {
+      "message": "Er du sikker på at du vil tilbakestille dette tillegget til standardinnstillinger?"
+   },
+   "costumeEditorFeatures": {
+      "message": "Kostymeeditor"
+   },
+   "creditTo": {
+      "message": "Kreditt til:"
+   },
+   "credits": {
+      "message": "Kreditter"
+   },
+   "danger": {
+      "message": "Farlig"
+   },
+   "dangerTooltip": {
+      "message": "Bruk med forsiktighet. Sørg for å forstå hva denne tilleggsfunksjonen gjør før du aktiverer den."
+   },
+   "dangerWarning": {
+      "message": "Er du sikker på at du vil slå på \"$1\"?"
+   },
+   "dark": {
+      "message": "Mørk"
+   },
+   "default": {
+      "message": "Standard"
+   },
+   "editorFeatures": {
+      "message": "Scratch Editor Funksjoner"
+   },
+   "editorThemes": {
+      "message": "Redaktør Temaer"
+   },
+   "enableButton": {
+      "message": "Aktiver"
+   },
+   "enableButtonDescription": {
+      "message": "Klikk på knappen for å aktivere."
+   },
+   "enablePermissionsDescription": {
+      "message": "Scratch Addons trenger tillatelse til å få tilgang til nettstedet for å fungere."
+   },
+   "enablePermissionsTitle": {
+      "message": "Vennligst aktiver tilgang til nettstedet."
+   },
+   "enabled": {
+      "description": "Used as a category name for enabled addons",
+      "message": "Aktivert"
+   },
+   "exploreAllAddons": {
+      "description": "Placeholder is a number. Example: explore all 80+ addons",
+      "message": "Utforsk alle $1 tillegg."
+   },
+   "export": {
+      "message": "Eksporter innstillinger"
+   },
+   "exportAndImportSettings": {
+      "message": "Eksporter og importer innstillinger"
+   },
+   "exportAndImportSettingsDescription": {
+      "message": "Eksporter innstillinger som en JSON-fil for bruk på andre datamaskiner."
+   },
+   "extensionDescription": {
+      "message": "Scratch Utvidelser gir tilpassbare funksjoner og temaer for Scratch."
+   },
+   "extensionHasUpdated": {
+      "message": "Scratch Addons har blitt oppdatert til v$1"
+   },
+   "extensionName": {
+      "message": "Scratch Utvidelser "
+   },
+   "extensionStoreDescription1": {
+      "description:": "Used in the description for the extension stores",
+      "message": "Velg blant 100+ alternativer:"
+   },
+   "extensionStoreDescription2": {
+      "description": "Used in the description for the extension stores",
+      "message": "• Raskt les og svar på meldinger ved å klikke på utvidelsesikonet.\n• Hopp inn i aktive flerspiller-spill med fanen for skybaserte spill.\n• Gjør hver side på Scratch-nettstedet vakrere med 3.0-stilen og alternativer for mørk modus og tilpassede fargetemaer.\n• Enkelt forlat studioer, forfrem eller fjern kuratorer, og bla gjennom følgere for å invitere.\n• Forbedre prosjektstyring med søkefeltet for Mine ting og knappen for å fjerne deling.\n• Forbedre prosjektavspillingen med en pauseknapp, 60FPS og støtte for spillkontroller.\n• Animer enklere med løkhud, nøyaktig fargevalg og kostymesøk.\n• Øk effektiviteten i kodingen din med blokksøk, søkbare nedtrekkslister, blokkbytte, enkeltgrep og kopier/lim inn.\n• Hold det ryddig med den automatisk skjulte blokkpaletten og sprite-mapper.\n• Sett direkte og frys prosjektminiatyrbilder til hvilket som helst bilde eller GIF.\n• Ta tilbake katteblokkene fra aprilsnarr.\n• Feilsøk prosjekter med logging, ytelsesovervåking og trinnvis utførelse.\n• Og mer med hver oppdatering!"
+   },
+   "extensionStoreDescription3": {
+      "description": "Used in the description for the extension stores. Do not translate \"GPL v3\" or the links.",
+      "message": "Denne utvidelsen er åpen kildekode-programvare lisensiert under GPL v3.\nFor å bidra eller sjekke kildekoden: https://github.com/ScratchAddons\nFor mer informasjon, gå til: ScratchAddons.com"
+   },
+   "extensionStoreDescription4": {
+      "description": "Used in the description for the extension stores",
+      "message": "Dette prosjektet er ikke tilknyttet, assosiert eller på noen måte offisielt knyttet til Scratch-nettstedet eller organisasjonene som vedlikeholder det."
+   },
+   "extensionUpdate": {
+      "message": "Scratch Addons utvidelsesoppdatering"
+   },
+   "featured": {
+      "message": "Anbefalt"
+   },
+   "featuredNew": {
+      "description": "Used as a category name for featured new addons and updates",
+      "message": "Valgt nye tillegg og oppdateringer"
+   },
+   "feedback": {
+      "message": "Gi tilbakemelding"
+   },
+   "fileNotSelected": {
+      "message": "Vennligst velg en innstillingsfil."
+   },
+   "filter": {
+      "message": "Filter:"
+   },
+   "forEditor": {
+      "message": "For redaktør"
+   },
+   "forWebsite": {
+      "message": "For nettsiden"
+   },
+   "forumWarningGeneral": {
+      "message": "Melding fra Scratch Addons-utvidelsen: Scratch-policyen forbyr diskusjon om nettleserutvidelser, inkludert Scratch Addons. Ikke reklamer for Scratch Addons eller noen av dens funksjoner. Hvis du har funnet en feil, vennligst $1."
+   },
+   "forums": {
+      "message": "Forum"
+   },
+   "forumsTooltip": {
+      "message": "Dette tillegget gjelder for Scratchs diskusjonsforum."
+   },
+   "games": {
+      "message": "Spill"
+   },
+   "import": {
+      "message": "Importer innstillinger"
+   },
+   "importFailed": {
+      "message": "Innstillingsfilen er ugyldig. Vennligst prøv igjen."
+   },
+   "importSuccess": {
+      "message": "Innstillinger er importert vellykket. Scratch Addons vil laste på nytt."
+   },
+   "language": {
+      "message": "Språk"
+   },
+   "libraryCredits": {
+      "message": "Vis lisenser for brukte biblioteker"
+   },
+   "licenses": {
+      "message": "Lisenser"
+   },
+   "licensesForLibrary": {
+      "message": "Lisenser for bibliotek $1"
+   },
+   "licensesTitle": {
+      "message": "Lisenser - Scratch Addons"
+   },
+   "light": {
+      "message": "Lys"
+   },
+   "messaging": {
+      "message": "Meldinger"
+   },
+   "moreSettings": {
+      "message": "Flere innstillinger"
+   },
+   "muteFor": {
+      "message": "Ikke forstyr"
+   },
+   "new": {
+      "description": "Tag for addons. Singular.",
+      "message": "Ny!"
+   },
+   "newGroup": {
+      "description": "Used as a category name for new addons and updates",
+      "message": "Andre nye tillegg og oppdateringer"
+   },
+   "notAffiliated": {
+      "message": "Scratch Addons er ikke tilknyttet Scratch."
+   },
+   "notifChangelog": {
+      "message": "Vis endringslogg"
+   },
+   "openInNewTab": {
+      "message": "Åpne i ny fane"
+   },
+   "others": {
+      "message": "Andre"
+   },
+   "permissions": {
+      "message": "Tillatelser"
+   },
+   "permissionsDenied": {
+      "message": "Nettstedstilgang kunne ikke aktiveres. Prøv igjen."
+   },
+   "permissionsScreenAlt": {
+      "message": "Skjermbilde av en dialogboks for å aktivere nettstedsadgang"
+   },
+   "permissionsTitle": {
+      "message": "Tillatelser - Scratch Addons"
+   },
+   "popupFeatures": {
+      "message": "Utvidelsespopupfunksjoner"
+   },
+   "presets": {
+      "message": "Presets"
+   },
+   "preview": {
+      "message": "Forhåndsvisning"
+   },
+   "profilesFeatures": {
+      "message": "Profiler"
+   },
+   "projectPageFeatures": {
+      "message": "Prosjektsider"
+   },
+   "quickSettings": {
+      "message": "Tillegg"
+   },
+   "readTheBlogPost": {
+      "description": "The placeholder is \"blog post\"",
+      "message": "Les $1 for mer informasjon."
+   },
+   "recentlyUsed": {
+      "description": "Used as a category name for recently used addons",
+      "message": "Nylig brukt"
+   },
+   "recommended": {
+      "message": "Anbefalt"
+   },
+   "recommendedTooltip": {
+      "message": "Dette anbefales av Scratch Addons. Prøv det ut!"
+   },
+   "reportItHere": {
+      "message": "meld det her"
+   },
+   "reset": {
+      "message": "Tilbakestill"
+   },
+   "resetToDefault": {
+      "message": "Tilbakestill til standardinnstillinger"
+   },
+   "review": {
+      "message": "Anmeldelse"
+   },
+   "runningOnThisPage": {
+      "message": "Tillegg på denne fanen"
+   },
+   "scratchAddonsSettings": {
+      "message": "Scratch Addons innstillinger"
+   },
+   "scratchAddonsTheme": {
+      "message": "Scratch Addons tema"
+   },
+   "scratchAddonsThemeDescription": {
+      "message": "Dette lar deg bytte mellom lyse og mørke temaer for denne innstillingsiden og utvidelsens popup."
+   },
+   "search": {
+      "message": "Søk"
+   },
+   "searchNotFound": {
+      "message": "Ingen resultater funnet. Kanskje prøv ulike søkeord?"
+   },
+   "settings": {
+      "message": "Innstillinger"
+   },
+   "settingsTitle": {
+      "message": "Innstillinger - Scratch Utvidelser"
+   },
+   "skipOpenFullSettings": {
+      "message": "Avbryt"
+   },
+   "theme": {
+      "message": "Temaen:"
+   },
+   "themes": {
+      "message": "Temaer"
+   },
+   "translate": {
+      "message": "Hjelp Oversett"
+   },
+   "unmute": {
+      "message": "Slå av Ikke forstyr"
+   },
+   "updated": {
+      "description": "Tag for addons with new features. Singular.",
+      "message": "Nye funksjoner"
+   },
+   "updatedWithSettings": {
+      "description": "Tag for addons with new settings. Singular.",
+      "message": "Nye innstillinger"
+   },
+   "useBrowserSync": {
+      "message": "Du kan også aktivere nettleserens innebygde synkroniseringsalternativer for å automatisk synkronisere innstillingene mellom enheter."
+   },
+   "viewLicenses": {
+      "message": "Vis bibliotekslisenser"
+   },
+   "viewSettings": {
+      "message": "Vis innstillingsfilen"
+   },
+   "websiteFeatures": {
+      "message": "Scratch Nettsted Funksjoner"
+   },
+   "websiteThemes": {
+      "message": "Nettside Temaer"
+   }
+}

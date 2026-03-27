@@ -1,0 +1,385 @@
+{
+   "15min": {
+      "message": "15 percig"
+   },
+   "1hour": {
+      "message": "1 óráig"
+   },
+   "4hours": {
+      "message": "4 órán keresztül"
+   },
+   "8hours": {
+      "message": "8 óráig"
+   },
+   "all": {
+      "message": "Minden"
+   },
+   "applySettings": {
+      "message": "Változtatások alkalmazása"
+   },
+   "beta": {
+      "message": "Béta"
+   },
+   "betaTooltip": {
+      "message": "Tartsd észben, hogy ez a kiegészítő lehet, hogy tartalmaz esetleges hibákat."
+   },
+   "blogPost": {
+      "message": "blogposzt"
+   },
+   "captureCommentConfirm": {
+      "message": "Ezen komment közzététele fiókod automatikus némításával járhat, így ideiglenesen nem kommentelhetsz. Többszöri némítás fiókod kitiltásával járhat a Scratchről. Biztosan közzéteszed ezt a kommentet?"
+   },
+   "captureCommentError": {
+      "description": "The placeholder is \"Browser Extension Policy\"",
+      "message": "A Scratch Addons üzenete: a kommented egy böngészőbővítményt tartalmaz. A $1 ellenzi ezek hirdetését, említését mivel a Scratch Csapata fizikailag nem tudja mindegyiket ellenőrizni, hogy biztonságosak-e. Kérlek, kövest a följebb említett irányelveket, és kérlek, ne említs vagy tegyél közzé linket böngészőbővítményekhez, amikor a Scratch-on posztolsz. Köszi!"
+   },
+   "captureCommentPolicy": {
+      "message": "Böngészőbővítmény Irányelvek"
+   },
+   "captureCommentPostAnyway": {
+      "message": "Posztolás mindenképpen"
+   },
+   "changelog": {
+      "message": "Változtatásnapló megtekintése"
+   },
+   "clickAllowDescription": {
+      "message": "Kattintson az \"Engedélyezés\"-re. A Scratch Addons újra fog töltődni, és a kiegészítő megint rendesen fog működni."
+   },
+   "close": {
+      "message": "Bezárás"
+   },
+   "codeEditorFeatures": {
+      "message": "Kód-szerkesztő"
+   },
+   "confirmImport": {
+      "message": "Megerősítés"
+   },
+   "confirmPreset": {
+      "message": "Biztos, töltse be ezt a sablont és írja felül a kiegészítő beállításait?"
+   },
+   "confirmReset": {
+      "message": "Biztos, hogy vissza szeretnéd állítani ezt a kiegészítőt az alapértelmezett beállításaira?"
+   },
+   "costumeEditorFeatures": {
+      "message": "Jelmez-szerkesztő"
+   },
+   "creditTo": {
+      "message": "Készítő(k):"
+   },
+   "credits": {
+      "message": "Készítők"
+   },
+   "danger": {
+      "message": "Veszélyes"
+   },
+   "dangerTooltip": {
+      "message": "Figyelemmel használd. Győződj meg róla, hogy mit is csinál igazából ez a kiegészítő, mielőtt bekapcsolnád."
+   },
+   "dangerWarning": {
+      "message": "Biztosan be szeretnéd kapcsolni a „$1” nevű kiegészítőt?"
+   },
+   "dark": {
+      "message": "Sötét"
+   },
+   "default": {
+      "message": "Alapértelmezett"
+   },
+   "editorFeatures": {
+      "message": "Funkciók a Scratch Szerkesztőjéhez"
+   },
+   "editorThemes": {
+      "message": "Szerkesztő témák"
+   },
+   "enableButton": {
+      "message": "Engedélyezés"
+   },
+   "enableButtonDescription": {
+      "message": "Kattintson a gombra az engedélyezéshez"
+   },
+   "enablePermissionsDescription": {
+      "message": "A Scratch Addons-nak ugyanis szüksége van oldal-hozzáférésekhez a megfelelő működéséhez."
+   },
+   "enablePermissionsTitle": {
+      "message": "Kérjük engedélyezze az oldal hozzáféréseit"
+   },
+   "enabled": {
+      "description": "Used as a category name for enabled addons",
+      "message": "Engedélyezett"
+   },
+   "exploreAllAddons": {
+      "description": "Placeholder is a number. Example: explore all 80+ addons",
+      "message": "Az összes $1 kiegészítő felfedezése"
+   },
+   "export": {
+      "message": "Beállítások exportálása"
+   },
+   "exportAndImportSettings": {
+      "message": "Beállítások exportálása és importálása"
+   },
+   "exportAndImportSettingsDescription": {
+      "message": "A beállítások elmentése egy JSON fájlként, hogy ugyenezeket majd egy másik gépen is lehessen használni."
+   },
+   "extensionDescription": {
+      "message": "A Scratch Addons személyre szabható funkciókat és témákat biztosít a scratch.mit.edu weboldalhoz és a projektszerkesztőjéhez."
+   },
+   "extensionHasUpdated": {
+      "message": "A Scratch Addons frissítődött a v$1-os verzióra"
+   },
+   "extensionName": {
+      "message": "Scratch Addons"
+   },
+   "extensionStoreDescription1": {
+      "description:": "Used in the description for the extension stores",
+      "message": "Válassz több, mint 100 opció közül:"
+   },
+   "extensionStoreDescription2": {
+      "description": "Used in the description for the extension stores",
+      "message": "• Gyorsan tudd elolvasni az üzeneteidet és válaszolni is tudj rájuk a bővítmény ikonjára kattintva.\n• Csatlakozz be többjátékos játékokba a felhőalapú játékok fül alatt.\n• Szépítsd meg az összes Scratch weboldalt 3.0-ás stílussal, valamint sötét és egyedi témákra való lehetőségekkel.\n• Könnyedén hagyj el műhelyeket, léptess elő vagy távolíts el kurátorokat, és böngéssz követők után a meghíváshoz.\n• Tedd könnyebbé a projektek igazgatását a Saját Dolgaim keresősávjával és a megosztás visszavonása gombbal.\n• Fokozd a projektlejátszó képességeit egy megállító gombbal, 60 FPS-sel, és gamepad-támogatással.\n• Animálj sokkal egyszerűbben \"onion skinning\"-el, pontos sínválasztással, és szereplőkereséssel.\n• Maxold ki a kódolási hatékonyságodat blokk-kereséssel, legördülőmenü-kereséssel, blokkátváltással, egyetlen blokk húzásával és másolás/beillesztéssel.\n• Maradj rendezett az automatikusan eltűnő blokkpalettával és szereplőmappákkal.\n• Közvetlenül állíts be és fagyaszd be a projektek bélyegképét.\n• Hozd vissza a macskás blokkokat az áprilisi Bolondok Napjáról.\n• Debuggolj projekteket naplózással, teljesítményfigyeléssel és lépésről-lépésre történő futtatással.\n• Meg még ennél is több, minden egyes frissítésnél!"
+   },
+   "extensionStoreDescription3": {
+      "description": "Used in the description for the extension stores. Do not translate \"GPL v3\" or the links.",
+      "message": "Ez a bővítmény nyílt-forráskódú szoftver-licenszelt a GPL v3 alatt.\nKözreműködéshez, vagy a forráskód megtekintéséhez: https://github.com/ScratchAddons\nTöbb információért: ScratchAddons.com"
+   },
+   "extensionStoreDescription4": {
+      "description": "Used in the description for the extension stores",
+      "message": "Ez a projekt nem kapcsolódott, társult, vagy bármilyen hivatalos módon csatlakoztatódott a Scratch weboldallal, vagy az azt fenntartó szervezetekkel."
+   },
+   "extensionUpdate": {
+      "message": "Scratch Addons bővítmény frissítés"
+   },
+   "featured": {
+      "message": "Kiemelt"
+   },
+   "featuredNew": {
+      "description": "Used as a category name for featured new addons and updates",
+      "message": "Kiemelt új kiegészítők és frissítések"
+   },
+   "feedback": {
+      "message": "Visszajelzés küldése"
+   },
+   "fileNotSelected": {
+      "message": "Kérjük válasszon ki egy beállítások fájlt."
+   },
+   "filter": {
+      "message": "Szűrő"
+   },
+   "forEditor": {
+      "message": "A szerkesztőhöz"
+   },
+   "forWebsite": {
+      "message": "A weboldalhoz"
+   },
+   "forumWarningGeneral": {
+      "message": "Üzenet a Scratch Addons bővítménytől: a Scratch irányelve tiltja a böngésző-bővitmények megvitatását, beleértve a Scratch Addons-t is. Ne reklámozd se magát a bővítményt, se valamelyik jellemzőjét. Ha találtál egy hibát, kérünk $1."
+   },
+   "forums": {
+      "message": "Fórumok"
+   },
+   "forumsTooltip": {
+      "message": "Ez a kiegészítő a Scratch Fórumaira vonatkozik"
+   },
+   "games": {
+      "message": "Játékok"
+   },
+   "import": {
+      "message": "Beállítások importálása"
+   },
+   "importFailed": {
+      "message": "A beállítások fájl hibás. Kérjük próbálja meg újra."
+   },
+   "importSuccess": {
+      "message": "A beállítások importálása sikeresen megtörtént. A Scratch Addons újra fog töltődni."
+   },
+   "language": {
+      "message": "Nyelv"
+   },
+   "libraryCredits": {
+      "message": "Használt könyvtárak licenszeinek megtekintése"
+   },
+   "licenses": {
+      "message": "Licenszek"
+   },
+   "licensesForLibrary": {
+      "message": "Licenszek a(z) $1 könyvtárhoz"
+   },
+   "licensesTitle": {
+      "message": "Licenszek - Scratch Addons"
+   },
+   "light": {
+      "message": "Világos"
+   },
+   "loading": {
+      "message": "Betöltés folyamatban, várj..."
+   },
+   "messaging": {
+      "message": "Üzenetek"
+   },
+   "moreSettings": {
+      "message": "További beállítások"
+   },
+   "muteFor": {
+      "message": "Ne zavarjanak"
+   },
+   "myList": {
+      "description": "Used as a placeholder for a list name.",
+      "message": "az én listám"
+   },
+   "myVariable": {
+      "description": "Used as a placeholder for a variable name.",
+      "message": "az én változóm"
+   },
+   "new": {
+      "description": "Tag for addons. Singular.",
+      "message": "Új!"
+   },
+   "newGroup": {
+      "description": "Used as a category name for new addons and updates",
+      "message": "Egyéb új kiegészítők és frissítések"
+   },
+   "notAffiliated": {
+      "message": "A Scratch Addons nem összekeverendő a Scratch-el."
+   },
+   "notifChangelog": {
+      "message": "Változtatásnapló megtekintése"
+   },
+   "openInNewTab": {
+      "message": "Megnyitás új ablakban"
+   },
+   "others": {
+      "message": "Egyéb"
+   },
+   "permissions": {
+      "message": "Engedélyek"
+   },
+   "permissionsDenied": {
+      "message": "Nem sikerült engedélyezni. Próbálja újra."
+   },
+   "permissionsScreenAlt": {
+      "message": "Képernyőkép az engedélyezésről"
+   },
+   "permissionsTitle": {
+      "message": "Engedélyek - Scratch Addons"
+   },
+   "playerThemes": {
+      "message": "Projektmegtekintő témák"
+   },
+   "popupFeatures": {
+      "message": "Funkciók a felugró ablakhoz"
+   },
+   "presets": {
+      "message": "Elmentett beállítások"
+   },
+   "preview": {
+      "message": "Előzetes megtekintés"
+   },
+   "profilesFeatures": {
+      "message": "Profilok"
+   },
+   "projectPageFeatures": {
+      "message": "Projekt oldalak"
+   },
+   "quickSettings": {
+      "message": "Kiegészítők"
+   },
+   "readTheBlogPost": {
+      "description": "The placeholder is \"blog post\"",
+      "message": "Olvasd el a(z) $1-t több infóért."
+   },
+   "recentlyUsed": {
+      "description": "Used as a category name for recently used addons",
+      "message": "Nemrég használt"
+   },
+   "recommended": {
+      "message": "Ajánlott"
+   },
+   "recommendedTooltip": {
+      "message": "A Scratch Addons javasolja ezt. Próbáld ki!"
+   },
+   "reportItHere": {
+      "message": "jelentsd fel itt"
+   },
+   "reset": {
+      "message": "Visszaállítás"
+   },
+   "resetToDefault": {
+      "message": "Visszaállítás az alapértelmezett beállításokra"
+   },
+   "review": {
+      "message": "Felülvizsgálat"
+   },
+   "runningOnThisPage": {
+      "message": "Kiegészítők ezen az ablakon"
+   },
+   "scratchAddonsSettings": {
+      "message": "Scratch Addons beállítások"
+   },
+   "scratchAddonsTheme": {
+      "message": "A Scratch Addons felületének témája"
+   },
+   "scratchAddonsThemeDescription": {
+      "message": "Lehetővé teszi, hogy váltogass világos, és sötét témák között ehhez a beállítási oldalhoz, valamint a bővítmény felugró ablakához."
+   },
+   "search": {
+      "message": "Keresés"
+   },
+   "searchNotFound": {
+      "message": "Nem található eredmény. Talán kipróbálhatná más kulcsszavakkal is?"
+   },
+   "sendFeedbackNotification": {
+      "message": "visszajelzés küldése"
+   },
+   "settings": {
+      "message": "Beállítások"
+   },
+   "settingsTitle": {
+      "message": "Beállítások - Scratch Addons"
+   },
+   "skipOpenFullSettings": {
+      "message": "Mégse"
+   },
+   "theme": {
+      "message": "Téma:"
+   },
+   "themes": {
+      "message": "Témák"
+   },
+   "thing": {
+      "description": "Used as a placeholder for a list item.",
+      "message": "dolog"
+   },
+   "translate": {
+      "message": "Segítség a fordításban"
+   },
+   "unmute": {
+      "message": "„Ne zavarjanak” kikapcsolása"
+   },
+   "untilEnabled": {
+      "message": "Kikapcsolásig"
+   },
+   "untilTomorrow": {
+      "message": "Holnapig"
+   },
+   "updated": {
+      "description": "Tag for addons with new features. Singular.",
+      "message": "Új funkciók"
+   },
+   "updatedWithSettings": {
+      "description": "Tag for addons with new settings. Singular.",
+      "message": "Új beállítások"
+   },
+   "useBrowserSync": {
+      "message": "A böngésző beépített szinkronizációját is tudja engedélyezni, hogy automatikusan szinkronizálja a beállításokat eszközök között."
+   },
+   "viewLicenses": {
+      "message": "Könyvtári licenszek megtekintése"
+   },
+   "viewSettings": {
+      "message": "Beállítás fájl megtekintése"
+   },
+   "websiteFeatures": {
+      "message": "Scratch Weboldalhoz funkciók"
+   },
+   "websiteThemes": {
+      "message": "Weboldal témák"
+   }
+}

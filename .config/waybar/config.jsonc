@@ -1,0 +1,62 @@
+{
+    "height": 41,
+    "spacing": 4,
+    "modules-left": [
+	    "tray",
+        "hyprland/window"
+    ],
+    "modules-center": [
+	    "hyprland/workspaces"
+    ],
+    "modules-right": [
+        "wireplumber",
+        "network",
+        "cpu",
+        "memory",
+        "clock",
+    ],
+    "hyprland/workspaces": {
+        "disable-scroll": true,
+        "all-outputs": true,
+        "warp-on-scroll": false,
+        "format": "{icon}{id}",
+        "format-icons": {
+	        "active": "*",
+            "visible": "^",
+            "default": "~"
+        }
+    },
+    "hyprland/window": {
+        "format": "{title}",
+        "tooltip": true
+    },
+    "tray": {
+        "spacing": 10
+    },
+    "clock": {
+        "tooltip-format": "<big>{:%Y %B}</big>\n<tt><small>{calendar}</small></tt>",
+        "format-alt": "{:%Y-%m-%d}"
+    },
+    "cpu": {
+        "format": "{usage}% cpu",
+    },
+    "memory": {
+        "format": "{}% ram"
+    },
+    "network": {
+        "format-wifi": "{essid} {signalStrength}% wlan",
+        "format-ethernet": "{ipaddr}/{cidr} eth",
+        "tooltip-format": "{ifname} via {gwaddr}",
+        "format-linked": "{ifname} /ip",
+        "format-disconnected": "/net",
+        "format-alt": "{ifname}: {ipaddr}/{cidr}"
+    },
+    "wireplumber": {
+        "format": "{volume}% vol",
+        "format-muted": "/vol",
+        "format-icons": [],
+        "scroll-step": 5,
+        "on-click": "pavucontrol",
+        "on-click-right": "wpctl set-mute @DEFAULT_AUDIO_SINK@ toggle"
+    }
+}

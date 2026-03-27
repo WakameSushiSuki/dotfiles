@@ -1,0 +1,347 @@
+{
+   "15min": {
+      "message": "15分鐘"
+   },
+   "1hour": {
+      "message": "1小時"
+   },
+   "4hours": {
+      "message": "4小時"
+   },
+   "8hours": {
+      "message": "8小時"
+   },
+   "all": {
+      "message": "全部"
+   },
+   "applySettings": {
+      "message": "套用變更"
+   },
+   "beta": {
+      "message": "測試版"
+   },
+   "betaTooltip": {
+      "message": "隨時注意。此擴充功能可能導致出錯。"
+   },
+   "captureCommentPostAnyway": {
+      "message": "仍然發送"
+   },
+   "changelog": {
+      "message": "查看更新紀錄"
+   },
+   "clickAllowDescription": {
+      "message": "點擊「允許」，Scratch Addons 就會重新載入，之後這些擴充功能就可以正常運作了。"
+   },
+   "close": {
+      "message": "關閉"
+   },
+   "codeEditorFeatures": {
+      "message": "程式編輯器"
+   },
+   "confirmImport": {
+      "message": "確認"
+   },
+   "confirmPreset": {
+      "message": "加載此預設並覆蓋此插件的當前設置？"
+   },
+   "confirmReset": {
+      "message": "確定要重設此擴充功能？"
+   },
+   "costumeEditorFeatures": {
+      "message": "造型編輯器"
+   },
+   "creditTo": {
+      "message": "致謝："
+   },
+   "credits": {
+      "message": "致謝"
+   },
+   "danger": {
+      "message": "危險"
+   },
+   "dangerTooltip": {
+      "message": "謹慎使用。啟用前確定你了解此擴充功能。"
+   },
+   "dangerWarning": {
+      "message": "確定要啟用$1這個擴充功能？"
+   },
+   "dark": {
+      "message": "深色"
+   },
+   "default": {
+      "message": "預設"
+   },
+   "editorFeatures": {
+      "message": "Scratch 編輯器功能"
+   },
+   "editorThemes": {
+      "message": "編輯器佈景"
+   },
+   "enableButton": {
+      "message": "啟用"
+   },
+   "enableButtonDescription": {
+      "message": "按下按鈕以啟用。"
+   },
+   "enablePermissionsDescription": {
+      "message": "Scratch Addons 需要網站權限才能工作"
+   },
+   "enablePermissionsTitle": {
+      "message": "請允許頁面存取"
+   },
+   "enabled": {
+      "description": "Used as a category name for enabled addons",
+      "message": "已啟用"
+   },
+   "exploreAllAddons": {
+      "description": "Placeholder is a number. Example: explore all 80+ addons",
+      "message": "探索全部 $1 個擴充功能："
+   },
+   "export": {
+      "message": "匯出設定"
+   },
+   "exportAndImportSettings": {
+      "message": "匯出與匯入設定"
+   },
+   "exportAndImportSettingsDescription": {
+      "message": "將設定匯出成 JSON 格式以便在其它電腦使用。"
+   },
+   "extensionDescription": {
+      "message": "Scratch Addons 為 scratch.mit.edu 網站和程式編輯器提供可自訂的功能和佈景主題。"
+   },
+   "extensionHasUpdated": {
+      "message": "Scratch Addons 更新至 v$1"
+   },
+   "extensionName": {
+      "message": "Scratch Addons"
+   },
+   "extensionStoreDescription1": {
+      "description:": "Used in the description for the extension stores",
+      "message": "從 100 多個選項中選擇："
+   },
+   "extensionStoreDescription2": {
+      "description": "Used in the description for the extension stores",
+      "message": "• 通過單擊擴展圖標快速閱讀和回覆訊息。\n• 使用雲遊戲選項卡進入活躍的多人遊戲。\n• 美化 Scratch 網站上的每個頁面，使用 3.0 樣式以及黑暗模式和自定義顏色主題選項。\n• 輕鬆離開工作室、提升或移除策展人，並瀏覽關注者以進行邀請。\n• 使用我的資料搜索欄和取消分享按鈕改進項目管理。\n• 通過暫停按鈕、60FPS 和遊戲手柄支持增強項目播放器。\n• 使用洋蔥皮、精確的顏色挑選和服裝搜索更輕鬆地製作動畫。\n• 通過塊搜索、可搜索的下拉菜單、塊切換、單抓取和複製/貼上來提高您的編碼效率。\n• 使用自動隱藏方塊調色板和角色資料夾夾保持整潔。\n• 直接將項目縮略圖設置和凍結為任何圖像或 GIF。\n• 帶回愚人節的貓貓積木 ฅ•ω•ฅ。\n• 使用日誌記錄、性能監控和逐步執行來調試項目。\n• 每次更新都有更多內容！"
+   },
+   "extensionStoreDescription3": {
+      "description": "Used in the description for the extension stores. Do not translate \"GPL v3\" or the links.",
+      "message": "此擴展應用是根據 GPL v3 許可的開源軟件。\n貢獻或檢查源代碼，請前往：https://github.com/ScratchAddons\n要瞭解更多信息，請前往：ScratchAddons.com"
+   },
+   "extensionStoreDescription4": {
+      "description": "Used in the description for the extension stores",
+      "message": "這個項目與 Scratch 網站或維護它的組織沒有任何直接、間接關聯。"
+   },
+   "extensionUpdate": {
+      "message": "Scratch Addons 擴展更新"
+   },
+   "featured": {
+      "message": "精選"
+   },
+   "featuredNew": {
+      "description": "Used as a category name for featured new addons and updates",
+      "message": "精選的新擴充功能與更新"
+   },
+   "feedback": {
+      "message": "傳送回饋"
+   },
+   "fileNotSelected": {
+      "message": "請選擇一個設定文件。"
+   },
+   "filter": {
+      "message": "篩選："
+   },
+   "forEditor": {
+      "message": "程式編輯器用"
+   },
+   "forWebsite": {
+      "message": "網站用"
+   },
+   "forumWarningGeneral": {
+      "message": "由 Scratch Addons 發出的訊息： Scratch 政策禁止討論任何擴充功能，包括 Scratch Addons。 所以不要宣傳 Scratch Addons 或其任何功能。 如果你發現了什麼問題，請$1。"
+   },
+   "forums": {
+      "message": "討論區"
+   },
+   "forumsTooltip": {
+      "message": "擴充功能適用於 Scratch 的討論區。"
+   },
+   "games": {
+      "message": "遊戲"
+   },
+   "import": {
+      "message": "匯入設定"
+   },
+   "importFailed": {
+      "message": "無效的設定文件，請再試一次。"
+   },
+   "importSuccess": {
+      "message": "設定成功匯入，Scratch Addons 將會重新啓動。"
+   },
+   "language": {
+      "message": "語言"
+   },
+   "libraryCredits": {
+      "message": "查看已使用的擴充功能庫授權"
+   },
+   "licenses": {
+      "message": "授權"
+   },
+   "licensesForLibrary": {
+      "message": "擴充功能庫使用授權$1"
+   },
+   "licensesTitle": {
+      "message": "授權 - Scratch Addons"
+   },
+   "light": {
+      "message": "淺色"
+   },
+   "loading": {
+      "message": "載入中..."
+   },
+   "messaging": {
+      "message": "訊息傳遞"
+   },
+   "moreSettings": {
+      "message": "更多設定"
+   },
+   "muteFor": {
+      "message": "請勿打擾"
+   },
+   "new": {
+      "description": "Tag for addons. Singular.",
+      "message": "全新！"
+   },
+   "newGroup": {
+      "description": "Used as a category name for new addons and updates",
+      "message": "其它新的擴充功能與更新"
+   },
+   "notAffiliated": {
+      "message": "Scratch Addons 不屬於 Scratch 團隊。"
+   },
+   "notifChangelog": {
+      "message": "查看更新紀錄"
+   },
+   "openInNewTab": {
+      "message": "以新頁籤開啟"
+   },
+   "others": {
+      "message": "其它"
+   },
+   "permissions": {
+      "message": "權限"
+   },
+   "permissionsDenied": {
+      "message": "無法允許頁面存取，請再試一次。"
+   },
+   "permissionsScreenAlt": {
+      "message": "允許頁面存取對話框的截圖"
+   },
+   "permissionsTitle": {
+      "message": "權限 - Scratch Addons"
+   },
+   "popupFeatures": {
+      "message": "附加彈出功能"
+   },
+   "presets": {
+      "message": "預設"
+   },
+   "preview": {
+      "message": "預覽"
+   },
+   "profilesFeatures": {
+      "message": "個人資訊"
+   },
+   "projectPageFeatures": {
+      "message": "專案頁面"
+   },
+   "quickSettings": {
+      "message": "擴充功能"
+   },
+   "recentlyUsed": {
+      "description": "Used as a category name for recently used addons",
+      "message": "最近使用"
+   },
+   "recommended": {
+      "message": "建議"
+   },
+   "recommendedTooltip": {
+      "message": "這是 Scratch Addons 推薦的。試試吧！"
+   },
+   "reportItHere": {
+      "message": "在此回報問題"
+   },
+   "reset": {
+      "message": "重設"
+   },
+   "resetToDefault": {
+      "message": "還原至預設值"
+   },
+   "review": {
+      "message": "檢討"
+   },
+   "runningOnThisPage": {
+      "message": "這個頁籤上的擴充功能"
+   },
+   "scratchAddonsSettings": {
+      "message": "Scratch Addons 設定"
+   },
+   "scratchAddonsTheme": {
+      "message": "Scratch Addons 佈景"
+   },
+   "scratchAddonsThemeDescription": {
+      "message": "讓你可以在設定頁或其它彈出選單切換淺色、深色的佈景。"
+   },
+   "search": {
+      "message": "搜尋"
+   },
+   "searchNotFound": {
+      "message": "找不到相關內容，試試其它關鍵字？"
+   },
+   "settings": {
+      "message": "設定"
+   },
+   "settingsTitle": {
+      "message": "設定 - Scratch Addons"
+   },
+   "skipOpenFullSettings": {
+      "message": "取消"
+   },
+   "theme": {
+      "message": "佈景："
+   },
+   "themes": {
+      "message": "佈景"
+   },
+   "translate": {
+      "message": "協助翻譯"
+   },
+   "untilEnabled": {
+      "message": "直到關閉"
+   },
+   "untilTomorrow": {
+      "message": "直到明天"
+   },
+   "updated": {
+      "description": "Tag for addons with new features. Singular.",
+      "message": "新的功能"
+   },
+   "updatedWithSettings": {
+      "description": "Tag for addons with new settings. Singular.",
+      "message": "新的設置"
+   },
+   "useBrowserSync": {
+      "message": "你還可以啟用瀏覽器內建的同步功能，以在設備之間自動同步設定。"
+   },
+   "viewLicenses": {
+      "message": "查看擴充功能庫授權"
+   },
+   "viewSettings": {
+      "message": "查看設定文件"
+   },
+   "websiteFeatures": {
+      "message": "Scratch 網站功能"
+   },
+   "websiteThemes": {
+      "message": "網站佈景"
+   }
+}

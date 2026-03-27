@@ -1,0 +1,412 @@
+{
+   "15min": {
+      "message": "На 15 минут"
+   },
+   "1hour": {
+      "message": "На 1 час"
+   },
+   "4hours": {
+      "message": "На 4 часа"
+   },
+   "8hours": {
+      "message": "На 8 часов"
+   },
+   "all": {
+      "message": "Все"
+   },
+   "applySettings": {
+      "message": "Применить изменения"
+   },
+   "beta": {
+      "message": "Бета"
+   },
+   "betaTooltip": {
+      "message": "Имейте в виду, что в этом дополнении могут быть ошибки."
+   },
+   "blogPost": {
+      "message": "запись в блоге"
+   },
+   "captureCommentConfirm": {
+      "message": "Публикация вышеупомянутого комментария может привести к автоматическому заглушению вашего аккаунта, временно лишая вас возможности публиковать на Scratch. Вы уверены Вы хотите опубликовать этот комментарий?"
+   },
+   "captureCommentError": {
+      "description": "The placeholder is \"Browser Extension Policy\"",
+      "message": "Сообщение созданное Scratch Addons: ваш комментарий упоминает об расширении для браузера. $1 настоятельно рекомендует пользователям не рекламировать их, так как Scratch Team не проверили их на безопасность и не может проверить каждое из них. Пожалуйста, соблюдайте вышеупомянутую политику, избегая отсылок на расширения браузера когда публикуете контент на Scratch."
+   },
+   "captureCommentPolicy": {
+      "message": "Политика Расширений Браузера"
+   },
+   "captureCommentPostAnyway": {
+      "message": "Всё равно опубликовать"
+   },
+   "changelog": {
+      "message": "Посмотреть историю изменений"
+   },
+   "clickAllowDescription": {
+      "message": "Нажмите \"Разрешить\". Scratch Addons перезагрузится и все аддоны станут работать нормально"
+   },
+   "close": {
+      "message": "Закрыть"
+   },
+   "codeEditorFeatures": {
+      "message": "Редактор кода"
+   },
+   "confirmImport": {
+      "message": "Подтвердить"
+   },
+   "confirmPreset": {
+      "message": "Загрузить предустановку, заменив текущие настройки аддона?"
+   },
+   "confirmReset": {
+      "message": "Вы уверены что хотите вернуть все настройки этого аддона к заводским?"
+   },
+   "costumeEditorFeatures": {
+      "message": "Редактор костюмов"
+   },
+   "creditTo": {
+      "message": "Благодарности:"
+   },
+   "credits": {
+      "message": "Благодарности"
+   },
+   "danger": {
+      "message": "Опасно"
+   },
+   "dangerTooltip": {
+      "message": "Используйте с осторожностью. Убедитесь, что понимаете, что делает этот аддон перед включением."
+   },
+   "dangerWarning": {
+      "message": "Вы уверены, что хотите включить аддон \"$1\"?"
+   },
+   "dark": {
+      "message": "Тёмная"
+   },
+   "default": {
+      "message": "По умолчанию"
+   },
+   "easterEggs": {
+      "message": "Пасхальные Яйца"
+   },
+   "editorFeatures": {
+      "message": "Возможности редактора Scratch"
+   },
+   "editorThemes": {
+      "message": "Темы редактора"
+   },
+   "enableButton": {
+      "message": "Включить"
+   },
+   "enableButtonDescription": {
+      "message": "Нажмите кнопку, чтобы включить."
+   },
+   "enablePermissionsDescription": {
+      "message": "Scratch Addons нужен доступ к сайту для работы"
+   },
+   "enablePermissionsTitle": {
+      "message": "Пожалуйста, предоставьте доступ к сайту"
+   },
+   "enabled": {
+      "description": "Used as a category name for enabled addons",
+      "message": "Включены"
+   },
+   "exploreAllAddons": {
+      "description": "Placeholder is a number. Example: explore all 80+ addons",
+      "message": "Исследуйте все $1 аддонов(а):"
+   },
+   "export": {
+      "message": "Экспортировать настройки"
+   },
+   "exportAndImportSettings": {
+      "message": "Экспортировать и импортировать настройки"
+   },
+   "exportAndImportSettingsDescription": {
+      "message": "Экспортируйте настройки в файл JSON для использования на других компьютерах."
+   },
+   "extensionDescription": {
+      "message": "Scratch Addons предоставляет настраиваемые функции и темы для веб-сайта Scratch и редактора проектов."
+   },
+   "extensionHasUpdated": {
+      "message": "Scratch Addons обновился до версии v$1"
+   },
+   "extensionName": {
+      "message": "Scratch Addons"
+   },
+   "extensionStoreDescription1": {
+      "description:": "Used in the description for the extension stores",
+      "message": "Выберите из 100+ опций:"
+   },
+   "extensionStoreDescription2": {
+      "description": "Used in the description for the extension stores",
+      "message": "• Быстро читайте сообщения и отвечайте на них, щелкнув значок расширения.\n• Присоединяйтесь к активным многопользовательским играм с помощью вкладки облачных игр.\n• Украсьте каждую страницу веб-сайта Scratch с помощью стиля 3.0 и опций для темного режима и пользовательских цветовых тем.\n• Легко покидайте студии, продвигайте или удаляйте кураторов и просматривайте подписчиков, чтобы пригласить их.\n• Улучшите управление проектами с помощью панели поиска в \"Моих работах\" и кнопки \"Отменить общий доступ\".\n• Расширьте возможности плеера проекта с помощью кнопки паузы, 60 FPS и поддержки геймпада.\n• Упростите анимацию благодаря onion skinning, точному выбору цвета и поиску костюма.\n• Повысьте эффективность кодирования с помощью поиска блоков, раскрывающихся списков с возможностью поиска, переключения блоков, однократного захвата и копирования/вставки.\n• Будьте аккуратны с автоматически скрывающейся палитрой блоков и папками спрайтов.\n• Непосредственно устанавливайте и закрепляйте обложки проекта на любом изображении или GIF.\n• Верните кошачьи блоки с первоапрельской шутки.\n• Отлаживайте проекты с ведением журнала, мониторингом производительности и пошаговым выполнением.\n• И многое другое с каждым обновлением!"
+   },
+   "extensionStoreDescription3": {
+      "description": "Used in the description for the extension stores. Do not translate \"GPL v3\" or the links.",
+      "message": "Это расширение является программным обеспечением с открытым исходным кодом под лицензией GPL v3.\nЧтобы внести свой вклад или проверить исходный код: https://github.com/ScratchAddons\nДля получения дополнительной информации перейдите по ссылке: ScratchAddons.com"
+   },
+   "extensionStoreDescription4": {
+      "description": "Used in the description for the extension stores",
+      "message": "Этот проект никак официально не связан с веб-сайтом Scratch или организациями, которые его поддерживают."
+   },
+   "extensionUpdate": {
+      "message": "Обновление расширения Scratch Addons"
+   },
+   "featured": {
+      "message": "Рекомендуемые"
+   },
+   "featuredNew": {
+      "description": "Used as a category name for featured new addons and updates",
+      "message": "Рекомендованные новые дополнения и обновления"
+   },
+   "feedback": {
+      "message": "Отправить отзыв"
+   },
+   "fileNotSelected": {
+      "message": "Пожалуйста выберите файл настроек."
+   },
+   "filter": {
+      "message": "Фильтр:"
+   },
+   "forEditor": {
+      "message": "Для редактора"
+   },
+   "forPlayer": {
+      "message": "Для проигрывателя проектов"
+   },
+   "forWebsite": {
+      "message": "Для вебсайта"
+   },
+   "forumWarning": {
+      "message": "Сообщение добавлено расширением Scratch Addons: уверьтесь, что ошибку, которую Вы собираетесь рапортовать, всё ёщё можно повторить при выключении всех браузерных расширений. Это можно сделать, перейдя на $2 и выключив каждое расширение, включая Scratch Addons. Если Вы уверены, что ошибка случается из-за Scratch Addons, пожалуйста, $1. "
+   },
+   "forumWarningGeneral": {
+      "message": "Сообщение от расширения Scratch Addons: Политика Scratch запрещает обсуждение расширений браузера, включая Scratch Addons. Не рекламируйте Scratch Addons или какие-либо его функции. Если Вы обнаружили ошибку, обращайтесь на $1."
+   },
+   "forums": {
+      "message": "Форумы"
+   },
+   "forumsTooltip": {
+      "message": "Этот аддон применяется к форумам Scratch."
+   },
+   "games": {
+      "message": "Игры"
+   },
+   "import": {
+      "message": "Импортировать настройки"
+   },
+   "importFailed": {
+      "message": "Файл настроек недействителен. Пожалуйста, попробуйте еще раз."
+   },
+   "importSuccess": {
+      "message": "Настройки были успешно импортированы. Scratch Addons будет перезагружено."
+   },
+   "incorrectAddonImport": {
+      "message": "Выбранный файл предназначен для дополнения \"$1\"."
+   },
+   "language": {
+      "message": "Язык"
+   },
+   "libraryCredits": {
+      "message": "Просмотр лицензий на используемые библиотеки"
+   },
+   "licenses": {
+      "message": "Лицензии"
+   },
+   "licensesForLibrary": {
+      "message": "Лицензии для библиотеки $1"
+   },
+   "licensesTitle": {
+      "message": "Лицензии - Scratch Addons"
+   },
+   "light": {
+      "message": "Светлая"
+   },
+   "loading": {
+      "message": "Загрузка..."
+   },
+   "messaging": {
+      "message": "Сообщения"
+   },
+   "moreSettings": {
+      "message": "Больше настроек"
+   },
+   "muteFor": {
+      "message": "Не беспокоить"
+   },
+   "myList": {
+      "description": "Used as a placeholder for a list name.",
+      "message": "мой список"
+   },
+   "myVariable": {
+      "description": "Used as a placeholder for a variable name.",
+      "message": "моя переменная"
+   },
+   "new": {
+      "description": "Tag for addons. Singular.",
+      "message": "Новое!"
+   },
+   "newGroup": {
+      "description": "Used as a category name for new addons and updates",
+      "message": "Другие новые дополнения и обновления"
+   },
+   "notAffiliated": {
+      "message": "Scratch Addons не связан с Scratch."
+   },
+   "notifChangelog": {
+      "message": "Посмотреть Журнал изменений"
+   },
+   "openFullSettings": {
+      "message": "Открыть страницу настроек"
+   },
+   "openInNewTab": {
+      "message": "Открыть в новой вкладке"
+   },
+   "others": {
+      "message": "Другие"
+   },
+   "permissions": {
+      "message": "Разрешения"
+   },
+   "permissionsDenied": {
+      "message": "Доступ к сайту не включен. Попробуйте заново."
+   },
+   "permissionsScreenAlt": {
+      "message": "Скриншот сообщения с запросом о предоставлении доступа к сайту"
+   },
+   "permissionsTitle": {
+      "message": "Разрешения -  Scratch Addons"
+   },
+   "playerFeatures": {
+      "message": "Возможности проигрывателя проектов"
+   },
+   "playerThemes": {
+      "message": "Темы проигрывателя проектов"
+   },
+   "popupFeatures": {
+      "message": "Функции всплывающих окон расширения"
+   },
+   "presets": {
+      "message": "Предустановки"
+   },
+   "preview": {
+      "message": "Предпросмотр"
+   },
+   "profilesFeatures": {
+      "message": "Профили"
+   },
+   "projectPageFeatures": {
+      "message": "Страницы проекта"
+   },
+   "quickSettings": {
+      "message": "Дополнения"
+   },
+   "readTheBlogPost": {
+      "description": "The placeholder is \"blog post\"",
+      "message": "Прочитайте $1 для дополнительной информации."
+   },
+   "recentlyUsed": {
+      "description": "Used as a category name for recently used addons",
+      "message": "Недавно использованные"
+   },
+   "recommended": {
+      "message": "Рекомендованное"
+   },
+   "recommendedTooltip": {
+      "message": "Это рекомендовано Scratch Addons. Попробуйте!"
+   },
+   "relatedAddons": {
+      "message": "Связанные дополнения"
+   },
+   "relatedTo": {
+      "message": "Связано с: $1"
+   },
+   "reportItHere": {
+      "message": "сообщите об этом здесь"
+   },
+   "reset": {
+      "message": "Сбросить"
+   },
+   "resetToDefault": {
+      "message": "Восстановить настройки по умолчанию"
+   },
+   "review": {
+      "message": "Отзыв"
+   },
+   "runningOnThisPage": {
+      "message": "Дополнения на этой странице"
+   },
+   "scratchAddonsSettings": {
+      "message": "Настройки Scratch Addons"
+   },
+   "scratchAddonsTheme": {
+      "message": "тема Scratch Addons"
+   },
+   "scratchAddonsThemeDescription": {
+      "message": "Это позволяет вам переключаться между светлой и темной темами для этой страницы настроек и всплывающего окна расширения."
+   },
+   "search": {
+      "message": "Поиск"
+   },
+   "searchNotFound": {
+      "message": "Результатов не найдено. Может быть попробуйте другие ключевые слова?"
+   },
+   "sendFeedbackNotification": {
+      "message": "отправьте отзыв"
+   },
+   "settings": {
+      "message": "Настройки"
+   },
+   "settingsPagePermission": {
+      "message": "Чтобы задействовать дополнение \"$1\", перейдите на страницу настроек."
+   },
+   "settingsTitle": {
+      "message": "Настройки - Scratch Addons"
+   },
+   "skipOpenFullSettings": {
+      "message": "Отменить"
+   },
+   "theme": {
+      "message": "Тема:"
+   },
+   "themes": {
+      "message": "Темы"
+   },
+   "thing": {
+      "description": "Used as a placeholder for a list item.",
+      "message": "штука"
+   },
+   "translate": {
+      "message": "Помочь с переводом"
+   },
+   "unmute": {
+      "message": "Выключить функцию Не беспокоить"
+   },
+   "untilEnabled": {
+      "message": "Пока не выключена"
+   },
+   "untilTomorrow": {
+      "message": "До завтра"
+   },
+   "updated": {
+      "description": "Tag for addons with new features. Singular.",
+      "message": "Новые функции"
+   },
+   "updatedWithSettings": {
+      "description": "Tag for addons with new settings. Singular.",
+      "message": "Новые настройки"
+   },
+   "useBrowserSync": {
+      "message": "Вы также можете включить встроенные параметры синхронизации вашего браузера, чтобы автоматически синхронизировать настройки между устройствами."
+   },
+   "viewLicenses": {
+      "message": "Посмотреть лицензии библиотек"
+   },
+   "viewSettings": {
+      "message": "Просмотреть файл настроек"
+   },
+   "websiteFeatures": {
+      "message": "Возможности сайта Scratch "
+   },
+   "websiteThemes": {
+      "message": "Темы сайта"
+   }
+}

@@ -1,0 +1,409 @@
+{
+   "15min": {
+      "message": "15分間"
+   },
+   "1hour": {
+      "message": "1時間"
+   },
+   "4hours": {
+      "message": "4時間"
+   },
+   "8hours": {
+      "message": "8時間"
+   },
+   "all": {
+      "message": "すべて"
+   },
+   "applySettings": {
+      "message": "変更を適用"
+   },
+   "beta": {
+      "message": "ベータ版"
+   },
+   "betaTooltip": {
+      "message": "バグが含まれている可能性があります。"
+   },
+   "blogPost": {
+      "message": "ブログ投稿"
+   },
+   "captureCommentConfirm": {
+      "message": "コメントを投稿しようとした場合は、アカウントがミュートされ、コメントが一定期間できなくなります。複数回ミュートされた場合はアカウントがブロックされる可能性もあります。本当に投稿したいですか?"
+   },
+   "captureCommentError": {
+      "description": "The placeholder is \"Browser Extension Policy\"",
+      "message": "Scratch Addonsからのお知らせ: このコメントは、ブラウザ拡張機能について言及しているようです。Scratchチームは、ブラウザ拡張機能の安全性の確認をせず、またすべて確認することが困難であることから、$1にて、ブラウザ拡張機能の宣伝を禁止しています。Scratchでの投稿時は、ブラウザ拡張機能に関し言及することを避けてください。"
+   },
+   "captureCommentPolicy": {
+      "message": "ブラウザ拡張機能ポリシー"
+   },
+   "captureCommentPostAnyway": {
+      "message": "それでも投稿する"
+   },
+   "changelog": {
+      "message": "更新履歴"
+   },
+   "clickAllowDescription": {
+      "message": "「許可」を押してください。Scratch Addonsは再読み込みされ、これ以降は正常に動作します。"
+   },
+   "close": {
+      "message": "閉じる"
+   },
+   "codeEditorFeatures": {
+      "message": "コードエディター"
+   },
+   "confirmImport": {
+      "message": "確認"
+   },
+   "confirmPreset": {
+      "message": "このプリセットを読み込んで、アドオンの現在の設定を上書きしますか?"
+   },
+   "confirmReset": {
+      "message": "このアドオンの設定を初期化しますか?"
+   },
+   "costumeEditorFeatures": {
+      "message": "コスチュームエディター"
+   },
+   "creditTo": {
+      "message": "クレジット:"
+   },
+   "credits": {
+      "message": "クレジット"
+   },
+   "danger": {
+      "message": "危険"
+   },
+   "dangerTooltip": {
+      "message": "注意: アドオンの中身を確認してから有効化しましょう。"
+   },
+   "dangerWarning": {
+      "message": "「$1」アドオンを有効化しますか?"
+   },
+   "dark": {
+      "message": "ダーク"
+   },
+   "default": {
+      "message": "デフォルト"
+   },
+   "easterEggs": {
+      "message": "イースターエッグ"
+   },
+   "editorFeatures": {
+      "message": "Scratchエディターの機能"
+   },
+   "editorThemes": {
+      "message": "エディターテーマ"
+   },
+   "enableButton": {
+      "message": "有効化"
+   },
+   "enableButtonDescription": {
+      "message": "ボタンを押して有効化できます。"
+   },
+   "enablePermissionsDescription": {
+      "message": "Scratch Addonsの動作には、サイトデータの読取りと変更が必要です。"
+   },
+   "enablePermissionsTitle": {
+      "message": "サイトデータの変更権限を有効化してください"
+   },
+   "enabled": {
+      "description": "Used as a category name for enabled addons",
+      "message": "現在有効"
+   },
+   "exploreAllAddons": {
+      "description": "Placeholder is a number. Example: explore all 80+ addons",
+      "message": "$1個のアドオンをすべて見る:"
+   },
+   "export": {
+      "message": "書き出し"
+   },
+   "exportAndImportSettings": {
+      "message": "設定の書き出し・読み込み"
+   },
+   "exportAndImportSettingsDescription": {
+      "message": "設定をJSONファイルとして書き出して、他のコンピューターで使用できます。"
+   },
+   "extensionDescription": {
+      "message": "Scratch Addonsは、scratch.mit.eduウェブサイトやプロジェクトエディター用のカスタマイズ可能な機能を提供します。"
+   },
+   "extensionHasUpdated": {
+      "message": "Scratch Addonsはv$1にアップデートしました。"
+   },
+   "extensionName": {
+      "message": "Scratch Addons"
+   },
+   "extensionStoreDescription1": {
+      "description:": "Used in the description for the extension stores",
+      "message": "100以上のオプションから選べます:"
+   },
+   "extensionStoreDescription2": {
+      "description": "Used in the description for the extension stores",
+      "message": "• 拡張機能のアイコンをクリックして、メッセージを読んで返信する。\n• クラウドゲームタブでプレイ中のマルチプレイヤーゲームに参入する。\n• Scratchウェブサイトの全ページを3.0スタイルとダークモードやカスタムのテーマで美しくする。\n• スタジオを簡単に脱退したり、キュレーターを招待・昇格したり、フォロワーを一覧から招待する。\n• 私の作品の検索バーと共有解除ボタンでプロジェクト管理を改善する。\n• 一時停止ボタン、60FPS、コントローラーサポートでプロジェクトプレーヤーを強化する。\n• 半透明コスチュームエディターや正確な色選択、コスチューム検索でアニメーションを簡単に作る。\n• ブロック検索、ドロップダウン検索、ブロック切り替え、ブロックつかみ、コピペなどでコーディング効率を向上する。\n• 自動で隠れるブロックパレットやスプライトフォルダーできれいにする。\n• プロジェクトのサムネイルを画像やGIFに直接設定、固定する。\n• エイプリルフールのキャットブロックを使用する。\n• ログ、パフォーマンスモニター、ステップ実行でプロジェクトをデバッグする。\n• そして、更新ごとに機能が追加されます!"
+   },
+   "extensionStoreDescription3": {
+      "description": "Used in the description for the extension stores. Do not translate \"GPL v3\" or the links.",
+      "message": "この拡張機能はGPL v3でライセンスされたオープンソースソフトウェアです。\n貢献し、またはソースコードを確認するには: https://github.com/ScratchAddons\n詳しくは ScratchAddons.com を確認してください。"
+   },
+   "extensionStoreDescription4": {
+      "description": "Used in the description for the extension stores",
+      "message": "このプロジェクトはScratchウェブサイトの運営者と連携せず、また後援その他一切の公式な関係を有しません。"
+   },
+   "extensionUpdate": {
+      "message": "Scratch Addons拡張機能の更新"
+   },
+   "featured": {
+      "message": "注目"
+   },
+   "featuredNew": {
+      "description": "Used as a category name for featured new addons and updates",
+      "message": "注目の新しいアドオンと更新"
+   },
+   "feedback": {
+      "message": "意見を送る"
+   },
+   "fileNotSelected": {
+      "message": "設定ファイルを選んでください。"
+   },
+   "filter": {
+      "message": "フィルター:"
+   },
+   "forEditor": {
+      "message": "エディター"
+   },
+   "forPlayer": {
+      "message": "プロジェクトプレイヤー"
+   },
+   "forWebsite": {
+      "message": "ウェブサイト"
+   },
+   "forumWarningGeneral": {
+      "message": "Scratch Addons拡張機能からのメッセージ: Scratch Addonsなどのブラウザー拡張機能についての議論は、Scratchの方針により禁止されています。Scratch Addonsやその機能を宣伝しないでください。バグを見つけた場合は、$1。"
+   },
+   "forums": {
+      "message": "フォーラム"
+   },
+   "forumsTooltip": {
+      "message": "Scratchのディスカッションフォーラムで使えます。"
+   },
+   "games": {
+      "message": "ゲーム"
+   },
+   "import": {
+      "message": "読み込み"
+   },
+   "importFailed": {
+      "message": "不正な設定ファイルが読み込まれました。もう一度やり直してください。"
+   },
+   "importSuccess": {
+      "message": "設定ファイルを読み込みました。Scratch Addonsは再読み込みします。"
+   },
+   "incorrectAddonImport": {
+      "message": "選択されたファイルは$1用です。"
+   },
+   "language": {
+      "message": "言語"
+   },
+   "libraryCredits": {
+      "message": "使用されたライブラリーのライセンスを読む"
+   },
+   "licenses": {
+      "message": "ライセンス"
+   },
+   "licensesForLibrary": {
+      "message": "ライブラリー$1のライセンス"
+   },
+   "licensesTitle": {
+      "message": "ライセンス - Scratch Addons"
+   },
+   "light": {
+      "message": "ライト"
+   },
+   "loading": {
+      "message": "読み込み中…"
+   },
+   "messaging": {
+      "message": "メッセージ"
+   },
+   "moreSettings": {
+      "message": "その他の設定"
+   },
+   "muteFor": {
+      "message": "通知を停止"
+   },
+   "myList": {
+      "description": "Used as a placeholder for a list name.",
+      "message": "リスト"
+   },
+   "myVariable": {
+      "description": "Used as a placeholder for a variable name.",
+      "message": "変数"
+   },
+   "new": {
+      "description": "Tag for addons. Singular.",
+      "message": "新機能!"
+   },
+   "newGroup": {
+      "description": "Used as a category name for new addons and updates",
+      "message": "その他の新しいアドオンと更新"
+   },
+   "notAffiliated": {
+      "message": "Scratch Addonsは非公式です。"
+   },
+   "notifChangelog": {
+      "message": "更新履歴"
+   },
+   "openFullSettings": {
+      "message": "設定ページを開く"
+   },
+   "openInNewTab": {
+      "message": "新しいタブで開く"
+   },
+   "others": {
+      "message": "その他"
+   },
+   "permissions": {
+      "message": "権限"
+   },
+   "permissionsDenied": {
+      "message": "権限が有効化できませんでした。もう一度やり直してください。"
+   },
+   "permissionsScreenAlt": {
+      "message": "サイトデータ権限を与える画面のスクリーンショット"
+   },
+   "permissionsTitle": {
+      "message": "権限 - Scratch Addons"
+   },
+   "playerFeatures": {
+      "message": "プロジェクトプレイヤーの機能"
+   },
+   "playerThemes": {
+      "message": "プロジェクトプレーヤーのテーマ"
+   },
+   "popupFeatures": {
+      "message": "ポップアップ機能"
+   },
+   "presets": {
+      "message": "プリセット"
+   },
+   "preview": {
+      "message": "プレビュー"
+   },
+   "profilesFeatures": {
+      "message": "プロフィール"
+   },
+   "projectPageFeatures": {
+      "message": "プロジェクトページ"
+   },
+   "quickSettings": {
+      "message": "アドオン"
+   },
+   "readTheBlogPost": {
+      "description": "The placeholder is \"blog post\"",
+      "message": "$1 で詳細を確認できます。"
+   },
+   "recentlyUsed": {
+      "description": "Used as a category name for recently used addons",
+      "message": "最近使ったアドオン"
+   },
+   "recommended": {
+      "message": "おすすめ"
+   },
+   "recommendedTooltip": {
+      "message": "Scratch Addonsおすすめです。試してみてね!"
+   },
+   "relatedAddons": {
+      "message": "関連アドオン："
+   },
+   "relatedTo": {
+      "message": "$1に関連"
+   },
+   "reportItHere": {
+      "message": "報告してください"
+   },
+   "reset": {
+      "message": "リセット"
+   },
+   "resetToDefault": {
+      "message": "初期設定に戻す"
+   },
+   "review": {
+      "message": "レビュー"
+   },
+   "runningOnThisPage": {
+      "message": "現在実行中"
+   },
+   "scratchAddonsSettings": {
+      "message": "Scratch Addons設定"
+   },
+   "scratchAddonsTheme": {
+      "message": "Scratch Addons テーマ"
+   },
+   "scratchAddonsThemeDescription": {
+      "message": "設定ページと拡張機能のポップアップのテーマを切り替えられます。"
+   },
+   "search": {
+      "message": "検索"
+   },
+   "searchNotFound": {
+      "message": "結果が見つかりませんでした。他のキーワードを試してみてください。"
+   },
+   "sendFeedbackNotification": {
+      "message": "意見を送る"
+   },
+   "settings": {
+      "message": "設定"
+   },
+   "settingsPagePermission": {
+      "message": "$1を有効化するには、設定ページに行ってください。"
+   },
+   "settingsTitle": {
+      "message": "設定 - Scratch Addons"
+   },
+   "skipOpenFullSettings": {
+      "message": "キャンセル"
+   },
+   "theme": {
+      "message": "テーマ:"
+   },
+   "themes": {
+      "message": "テーマ"
+   },
+   "thing": {
+      "description": "Used as a placeholder for a list item.",
+      "message": "なにか"
+   },
+   "translate": {
+      "message": "翻訳を手伝う"
+   },
+   "unmute": {
+      "message": "通知を再開"
+   },
+   "untilEnabled": {
+      "message": "オフにするまで"
+   },
+   "untilTomorrow": {
+      "message": "明日まで"
+   },
+   "updated": {
+      "description": "Tag for addons with new features. Singular.",
+      "message": "新機能"
+   },
+   "updatedWithSettings": {
+      "description": "Tag for addons with new settings. Singular.",
+      "message": "設定追加"
+   },
+   "useBrowserSync": {
+      "message": "ブラウザーの同期機能が有効化されている場合は、自動で設定が同期されます。"
+   },
+   "viewLicenses": {
+      "message": "ライブラリーのライセンスを読む"
+   },
+   "viewSettings": {
+      "message": "設定ファイルを閲覧"
+   },
+   "websiteFeatures": {
+      "message": "Scratchウェブサイトの機能"
+   },
+   "websiteThemes": {
+      "message": "ウェブサイトテーマ"
+   }
+}

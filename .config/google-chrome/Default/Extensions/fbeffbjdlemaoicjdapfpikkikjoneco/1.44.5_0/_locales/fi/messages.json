@@ -1,0 +1,422 @@
+{
+   "15min": {
+      "message": "15 minuutiksi"
+   },
+   "1hour": {
+      "message": "1 tunniksi"
+   },
+   "4hours": {
+      "message": "4 tunniksi"
+   },
+   "8hours": {
+      "message": "8 tunniksi"
+   },
+   "all": {
+      "message": "Kaikki"
+   },
+   "applySettings": {
+      "message": "Ota muutokset käyttöön"
+   },
+   "beta": {
+      "message": "Beeta"
+   },
+   "betaTooltip": {
+      "message": "Muista, että tässä lisäosassa saattaa olla bugeja."
+   },
+   "blogPost": {
+      "message": "blogipostauksen"
+   },
+   "captureCommentConfirm": {
+      "message": "Tämän kommentin lähettäminen saattaa johtaa tilisi automaattiseen mykistämiseen estäen sinua tilapäisesti kommentoimasta. Jatkuva mykistys voi johtaa tilisi estämiseen Scratchista. Tahdotko varmasti lähettää tämän kommentin?"
+   },
+   "captureCommentError": {
+      "description": "The placeholder is \"Browser Extension Policy\"",
+      "message": "Scratch-lisäosien lisäämä viesti: Kommentissasi mainitaan selainlaajennus. $1 kieltää Scratchaajia mainostamasta niitä, koska Scratch-tiimi ei ole tarkastanut niiden turvallisuutta eikä pystyisi tarkastamaan jokaista. Noudatathan edellä mainittua käytäntöä välttämällä mainintoja selainlaajennuksista postatessasi Scratchissa."
+   },
+   "captureCommentPolicy": {
+      "message": "Selainlaajennuskäytäntö"
+   },
+   "captureCommentPostAnyway": {
+      "message": "Lähetä silti"
+   },
+   "changelog": {
+      "message": "Näytä muutosloki"
+   },
+   "clickAllowDescription": {
+      "message": "Klikkaa \"Salli\". Scratch-lisäosat latautuu uudelleen ja lisäosat alkavat taas toimia oikein"
+   },
+   "close": {
+      "message": "Sulje"
+   },
+   "codeEditorFeatures": {
+      "message": "Koodieditori"
+   },
+   "confirmImport": {
+      "message": "Vahvista"
+   },
+   "confirmPreset": {
+      "message": "Ladataanko tämä esiasetus ja korvataanko tämän lisäosan nykyiset asetukset?"
+   },
+   "confirmReset": {
+      "message": "Oletko varma, että haluat palauttaa tämän lisäosan oletusasetuksiin?"
+   },
+   "costumeEditorFeatures": {
+      "message": "Asuste-editori"
+   },
+   "creditTo": {
+      "message": "Tekijät:"
+   },
+   "credits": {
+      "message": "Tekijät"
+   },
+   "danger": {
+      "message": "Vaarallinen"
+   },
+   "dangerTooltip": {
+      "message": "Käytä varoen. Varmista, että ymmärrät, mitä tämä lisäosa tekee, ennen kuin otat sen käyttöön."
+   },
+   "dangerWarning": {
+      "message": "Oletko varma, että haluat ottaa käyttöön \"$1\" -lisäosan?"
+   },
+   "dark": {
+      "message": "Tumma"
+   },
+   "default": {
+      "message": "Oletus"
+   },
+   "easterEggs": {
+      "message": "Pääsiäismunat"
+   },
+   "editorFeatures": {
+      "message": "Scratch-editorin ominaisuudet"
+   },
+   "editorThemes": {
+      "message": "Editorin teemat"
+   },
+   "enableButton": {
+      "message": "Salli"
+   },
+   "enableButtonDescription": {
+      "message": "Ota käyttöön napauttamalla painiketta."
+   },
+   "enablePermissionsDescription": {
+      "message": "Scratch-lisäosat tarvitsee sivun luvan toimiakseen."
+   },
+   "enablePermissionsTitle": {
+      "message": "Salli pääsy sivustolle"
+   },
+   "enabled": {
+      "description": "Used as a category name for enabled addons",
+      "message": "Käyttöönotetut"
+   },
+   "exploreAllAddons": {
+      "description": "Placeholder is a number. Example: explore all 80+ addons",
+      "message": "Tutustu kaikkiin $1 lisäosaan:"
+   },
+   "export": {
+      "message": "Lataa asetukset"
+   },
+   "exportAndImportSettings": {
+      "message": "Lataa ja tuo asetukset"
+   },
+   "exportAndImportSettingsDescription": {
+      "message": "Lataa asetukset JSON-tiedostona käytettäväksi muissa tietokoneissa."
+   },
+   "extensionDescription": {
+      "message": "Scratch-lisäosat tarjoaa mukautettavia ominaisuuksia ja teemoja scratch.mit.edu-verkkosivustolle ja projektieditorille."
+   },
+   "extensionHasUpdated": {
+      "message": "Scratch-lisäosat on päivitetty versioon $1"
+   },
+   "extensionName": {
+      "message": "Scratch-lisäosat"
+   },
+   "extensionStoreDescription1": {
+      "description:": "Used in the description for the extension stores",
+      "message": "Valitse yli 100 vaihtoehdosta:"
+   },
+   "extensionStoreDescription2": {
+      "description": "Used in the description for the extension stores",
+      "message": "• Voit lukea viestejä ja vastata niihin nopeasti napsauttamalla laajennuskuvaketta.\n• Hyppää aktiivisiin moninpeleihin pilvipelit-välilehden avulla.\n• Kaunista Scratch-verkkosivuston jokaista sivua 3.0-tyylillä ja tumman tilan vaihtoehdoilla ja mukautetuilla väriteemoilla.\n• Poistu helposti studioista, ylennä tai poista kuraattoreita ja selaa seuraajia kutsuaksesi heitä studioihin.\n• Paranna projektinhallintaa Omat tavarat -hakupalkin ja jakamisen perumispainikkeen avulla.\n• Paranna projektisoitinta taukopainikkeella, 60 FPS:llä ja peliohjaimen tuella.\n• Animoi helpommin sipulin kuorimisen, tarkan värin valitsemisen ja asustehaun avulla.\n• Paranna koodaustehokkuuttasi lohkohaulla, haettavissa olevilla pudotusvalikoilla, lohkon vaihtamisella, yhdellä raahauksella ja kopioimalla/liittämällä.\n• Pysy siistinä automaattisesti piiloutuvan lohkopaletin ja hahmokansioiden avulla.\n• Aseta ja pysäytä projektin pikkukuvat suoraan mihin tahansa kuvaan tai GIF-tiedostoon.\n• Tuo takaisin kissalohkot Aprillipiloista.\n• Tee projekteihin virheenkorjaus kirjaamalla, suorittamalla suorituskyvyn valvonnalla ja suorittamalla vaiheittaisen suoritusmuodon.\n• Ja lisää jokaisessa päivityksessä!"
+   },
+   "extensionStoreDescription3": {
+      "description": "Used in the description for the extension stores. Do not translate \"GPL v3\" or the links.",
+      "message": "Tämä laajennus on avoimen lähdekoodin ohjelmisto, jonka käyttölupa on GPL v3.\nVoit osallistua tai tutkia lähdekoodia osoitteessa: https://github.com/ScratchAddons\nLisätietoja löydät osoitteesta: ScratchAddons.com"
+   },
+   "extensionStoreDescription4": {
+      "description": "Used in the description for the extension stores",
+      "message": "Tämä projekti ei ole liitoksissa Scratch-verkkosivustoon tai sitä ylläpitäviin organisaatioihin tai millään tavalla virallisesti liitoksissa siihen."
+   },
+   "extensionUpdate": {
+      "message": "Scratch-lisäosat-laajennuksen päivitys"
+   },
+   "extensionUpdateImageAlt_v1_44": {
+      "message": "Näyttökuva \"värjää mukautetut lohkot\" -lisäosasta"
+   },
+   "extensionUpdateInfo1_v1_44": {
+      "description": "The placeholder is \"Scratch Addons settings\".",
+      "message": "Uudella \"värjää mukautetut lohkot\" -lisäosalla voi valita mukautetulle lohkolle haluamansa värin. Ota se käyttöön $1 -sivulla."
+   },
+   "extensionUpdateInfo2_v1_44": {
+      "message": "Lisäksi tämä päivitys lisää \"virheenkorjaus\"-lisäosaan ajastuslohkoja ja rivikohtaisen profilointitoiminnon."
+   },
+   "featured": {
+      "message": "Esittelyssä"
+   },
+   "featuredNew": {
+      "description": "Used as a category name for featured new addons and updates",
+      "message": "Esittelyssä uusia lisäosia ja päivityksiä"
+   },
+   "feedback": {
+      "message": "Lähetä palautetta"
+   },
+   "fileNotSelected": {
+      "message": "Valitse asetustiedosto."
+   },
+   "filter": {
+      "message": "Suodatin:"
+   },
+   "forEditor": {
+      "message": "Editorille"
+   },
+   "forPlayer": {
+      "message": "Projektisoitin"
+   },
+   "forWebsite": {
+      "message": "Verkkosivustolle"
+   },
+   "forumWarning": {
+      "message": "Scratch-lisäosien lisäämä viesti: Varmista, että vika, josta olet aikeissa ilmoittaa, tapahtuu silloinkin, kun kaikki selainlaajennukset on kytketty pois päältä. Siirry $2-sivulle ja kytke pois päältä kaikki laajennukset, myös Scratch-lisäosat. Jos uskot, että Scratch-lisäosat aiheuttaa vian, $1."
+   },
+   "forumWarningGeneral": {
+      "message": "Viesti Scratch-lisäosat-laajennuksesta: Scratchin toimintaperiaate kieltää keskustelun selainlaajennuksista, mukaan lukien Scratch-lisäosat. Älä mainosta Scratch-lisäosia tai mitään sen ominaisuuksia. Jos löysit bugin, $1."
+   },
+   "forums": {
+      "message": "Foorumit"
+   },
+   "forumsTooltip": {
+      "message": "Tämä lisäosa koskee Scratchin keskustelufoorumeita."
+   },
+   "games": {
+      "message": "Pelit"
+   },
+   "import": {
+      "message": "Tuo asetukset"
+   },
+   "importFailed": {
+      "message": "Asetustiedosto on virheellinen. Yritä uudelleen."
+   },
+   "importSuccess": {
+      "message": "Asetukset on tuotu onnistuneesti. Scratch-lisäosat latautuu uudelleen."
+   },
+   "incorrectAddonImport": {
+      "message": "Valittu tiedosto on \"$1\" -lisäosaa varten."
+   },
+   "language": {
+      "message": "Kieli"
+   },
+   "libraryCredits": {
+      "message": "Näytä käytettyjen kirjastojen käyttöluvat"
+   },
+   "licenses": {
+      "message": "Käyttöluvat"
+   },
+   "licensesForLibrary": {
+      "message": "Käyttöluvat kirjastolle $1"
+   },
+   "licensesTitle": {
+      "message": "Käyttöluvat - Scratch-lisäosat"
+   },
+   "light": {
+      "message": "Vaalea"
+   },
+   "loading": {
+      "message": "Ladataan..."
+   },
+   "messaging": {
+      "message": "Viestit"
+   },
+   "moreSettings": {
+      "message": "Lisää asetuksia"
+   },
+   "muteFor": {
+      "message": "Älä häiritse -tila"
+   },
+   "myList": {
+      "description": "Used as a placeholder for a list name.",
+      "message": "listani"
+   },
+   "myVariable": {
+      "description": "Used as a placeholder for a variable name.",
+      "message": "muuttujani"
+   },
+   "new": {
+      "description": "Tag for addons. Singular.",
+      "message": "Uutta!"
+   },
+   "newGroup": {
+      "description": "Used as a category name for new addons and updates",
+      "message": "Muut uudet lisäosat ja päivitykset"
+   },
+   "notAffiliated": {
+      "message": "Scratch-lisäosat ei ole kytköksissä Scratchiin."
+   },
+   "notifChangelog": {
+      "message": "Näytä muutosloki"
+   },
+   "openFullSettings": {
+      "message": "Avaa asetussivu"
+   },
+   "openInNewTab": {
+      "message": "Avaa uudessa selainvälilehdessä"
+   },
+   "others": {
+      "message": "Muut"
+   },
+   "permissions": {
+      "message": "Luvat"
+   },
+   "permissionsDenied": {
+      "message": "Sivun pääsyä ei voitu sallia. Yritä uudelleen."
+   },
+   "permissionsScreenAlt": {
+      "message": "Näyttökuva valintaikkunasta, jolla sivun käyttö sallitaan"
+   },
+   "permissionsTitle": {
+      "message": "Luvat - Scratch-lisäosat"
+   },
+   "playerFeatures": {
+      "message": "Projektisoittimen ominaisuudet"
+   },
+   "playerThemes": {
+      "message": "Projektisoittimen teemat"
+   },
+   "popupFeatures": {
+      "message": "Laajennuksen ponnahdusikkunan ominaisuudet"
+   },
+   "presets": {
+      "message": "Esiasetukset"
+   },
+   "preview": {
+      "message": "Esikatselu"
+   },
+   "profilesFeatures": {
+      "message": "Profiilit"
+   },
+   "projectPageFeatures": {
+      "message": "Projektisivut"
+   },
+   "quickSettings": {
+      "message": "Lisäosat"
+   },
+   "readTheBlogPost": {
+      "description": "The placeholder is \"blog post\"",
+      "message": "Lisätietoja saat lukemalla $1."
+   },
+   "recentlyUsed": {
+      "description": "Used as a category name for recently used addons",
+      "message": "Äskettäin käytetyt"
+   },
+   "recommended": {
+      "message": "Suositeltava"
+   },
+   "recommendedTooltip": {
+      "message": "Tämä on Scratch-lisäosien suosittelema. Kokeile sitä!"
+   },
+   "relatedAddons": {
+      "message": "Samankaltaiset lisäosat:"
+   },
+   "relatedTo": {
+      "message": "Liittyy lisäosaan: $1"
+   },
+   "reportItHere": {
+      "message": "ilmoitathan siitä täällä"
+   },
+   "reset": {
+      "message": "Palauta"
+   },
+   "resetToDefault": {
+      "message": "Palauta oletusasetuksiin"
+   },
+   "review": {
+      "message": "Esikatselu"
+   },
+   "runningOnThisPage": {
+      "message": "Lisäosat tällä välilehdellä"
+   },
+   "scratchAddonsSettings": {
+      "message": "Scratch-lisäosien asetukset"
+   },
+   "scratchAddonsTheme": {
+      "message": "Scratch-lisäosien teema"
+   },
+   "scratchAddonsThemeDescription": {
+      "message": "Tämän asetuksen avulla voit vaihtaa asetussivun ja laajennuksen ponnahdusikkunan vaalean ja tumman tilan välillä."
+   },
+   "search": {
+      "message": "Hae"
+   },
+   "searchNotFound": {
+      "message": "Tuloksia ei löytynyt. Ehkä eri avainsanojen kokeilu auttaa?"
+   },
+   "sendFeedbackNotification": {
+      "message": "lähetä palautetta"
+   },
+   "settings": {
+      "message": "Asetukset"
+   },
+   "settingsPagePermission": {
+      "message": "Ota \"$1\" -lisäosa käyttöön asetussivulla."
+   },
+   "settingsTitle": {
+      "message": "Asetukset - Scratch-lisäosat"
+   },
+   "skipOpenFullSettings": {
+      "message": "Peru"
+   },
+   "theme": {
+      "message": "Teema:"
+   },
+   "themes": {
+      "message": "Teemat"
+   },
+   "thing": {
+      "description": "Used as a placeholder for a list item.",
+      "message": "asia"
+   },
+   "translate": {
+      "message": "Auta kääntämään"
+   },
+   "unmute": {
+      "message": "Poista Älä häiritse -tila käytöstä"
+   },
+   "untilEnabled": {
+      "message": "Kunnes se kytketään pois päältä"
+   },
+   "untilTomorrow": {
+      "message": "Huomiseen saakka"
+   },
+   "updated": {
+      "description": "Tag for addons with new features. Singular.",
+      "message": "Uudet ominaisuudet"
+   },
+   "updatedWithSettings": {
+      "description": "Tag for addons with new settings. Singular.",
+      "message": "Uudet asetukset"
+   },
+   "useBrowserSync": {
+      "message": "Voit ottaa käyttöön myös selaimesi sisäänrakennetun synkronointimahdollisuuden, jotta asetukset synkronoidaan automaattisesti laitteiden välillä."
+   },
+   "viewLicenses": {
+      "message": "Näytä kirjaston käyttöluvat"
+   },
+   "viewSettings": {
+      "message": "Näytä asetustiedosto"
+   },
+   "websiteFeatures": {
+      "message": "Scratch-verkkosivuston ominaisuudet"
+   },
+   "websiteThemes": {
+      "message": "Verkkosivuston teemat"
+   }
+}

@@ -1,0 +1,1 @@
+import{u as t}from"./ViewState-zl4yje6R.js";var n=(t=>(t.Content="content",t.Integrations="integrations",t.IntegrationConnect="integrationConnect",t.Mock="mock",t))(n||{});const o=t("tasks",{views:{content:{defaultView:!0,order:1},integrations:{order:2},integrationConnect:{order:3},mock:{order:1}}});export{n as T,o as u};

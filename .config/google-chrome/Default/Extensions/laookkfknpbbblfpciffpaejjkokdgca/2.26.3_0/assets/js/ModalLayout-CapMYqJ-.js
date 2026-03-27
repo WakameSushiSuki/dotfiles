@@ -1,0 +1,1 @@
+import{j as r}from"./Analytics-CHMgXC4A.js";import{n as a}from"./_plugin-vue2_normalizer-DeUNqxFl.js";const t=a(r({name:"ModalLayout"}),(function(){var r=this,a=r._self._c;return r._self._setupProxy,a("div",{staticClass:"modal-layout dark brand-full-override"},[r._t("default")],2)}),[],!1,null,"fd00910d").exports;export{t as M};

@@ -1,0 +1,1 @@
+import{n as r}from"./_plugin-vue2_normalizer-DeUNqxFl.js";const e=r({name:"BaseDropdownDivider"},(function(){return(0,this._self._c)("div",{staticClass:"base-dropdown-divider"})}),[],!1,null,"65e6c333").exports;export{e as B};

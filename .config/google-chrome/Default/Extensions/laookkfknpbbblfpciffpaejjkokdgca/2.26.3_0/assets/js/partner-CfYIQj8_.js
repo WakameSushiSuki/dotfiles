@@ -1,0 +1,1 @@
+import{p as r}from"./index-B6IvCNwa.js";var e=0;function n(){return r[e]}export{n as g};

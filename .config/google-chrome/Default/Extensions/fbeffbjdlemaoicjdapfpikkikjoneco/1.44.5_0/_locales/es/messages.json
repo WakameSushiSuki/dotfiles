@@ -1,0 +1,370 @@
+{
+   "15min": {
+      "message": "Por 15 minutos"
+   },
+   "1hour": {
+      "message": "Por 1 hora"
+   },
+   "4hours": {
+      "message": "Por 4 horas"
+   },
+   "8hours": {
+      "message": "Por 8 horas"
+   },
+   "all": {
+      "message": "Todos"
+   },
+   "applySettings": {
+      "message": "Aplicar cambios"
+   },
+   "beta": {
+      "message": "Beta"
+   },
+   "betaTooltip": {
+      "message": "Tenga en cuenta que este addon podría tener errores."
+   },
+   "blogPost": {
+      "message": "entrada del blog"
+   },
+   "captureCommentConfirm": {
+      "message": "Publicar este comentario puede provocar el silenciamiento automático de su cuenta, lo que le impedirá comentar temporalmente. El silenciamiento persistente puede resultar en el bloqueo de su cuenta de Scratch. ¿Seguro que quieres publicar este comentario?"
+   },
+   "captureCommentError": {
+      "description": "The placeholder is \"Browser Extension Policy\"",
+      "message": "Mensaje agregado por Scratch Addons: su comentario menciona una extensión del navegador. La $1 insta a los Scratchers a que no las anuncien, ya que su seguridad no fue revisada por el Equipo de Scratch y es imposible que revisen cada una. Por favor cumpla la política antes mencionada y evite cualquier referencia a las extensiones del navegador cuando publique en Scratch."
+   },
+   "captureCommentPolicy": {
+      "message": "Browser Extension Policy"
+   },
+   "captureCommentPostAnyway": {
+      "message": "Publicar de todas formas"
+   },
+   "changelog": {
+      "message": "Ver lista de cambios"
+   },
+   "clickAllowDescription": {
+      "message": "Haga click en \"Permitir\". Scratch Addons se actualizará y los addons empezarán a funcionar correctamente de nuevo."
+   },
+   "close": {
+      "message": "Cerrar"
+   },
+   "codeEditorFeatures": {
+      "message": "Editor de Código"
+   },
+   "confirmImport": {
+      "message": "Confirmar"
+   },
+   "confirmPreset": {
+      "message": "¿Cargar este preset y sobrescribir los ajustes actuales de este addon?"
+   },
+   "confirmReset": {
+      "message": "¿Está seguro de que quiere restablecer este addon a sus ajustes predeterminados?"
+   },
+   "costumeEditorFeatures": {
+      "message": "Editor de Disfraces"
+   },
+   "creditTo": {
+      "message": "Crédito a:"
+   },
+   "credits": {
+      "message": "Créditos"
+   },
+   "danger": {
+      "message": "Peligroso"
+   },
+   "dangerTooltip": {
+      "message": "Usar con cuidado. Asegúrese de entender qué hace este addon antes de activarlo."
+   },
+   "dangerWarning": {
+      "message": "¿Está seguro de que quiere activar el addon \"$1\"?"
+   },
+   "dark": {
+      "message": "Oscuro"
+   },
+   "default": {
+      "message": "Predeterminado"
+   },
+   "editorFeatures": {
+      "message": "Funciones del Editor de Scratch"
+   },
+   "editorThemes": {
+      "message": "Temas del Editor"
+   },
+   "enableButton": {
+      "message": "Activar"
+   },
+   "enableButtonDescription": {
+      "message": "Haga click en el botón para activar."
+   },
+   "enablePermissionsDescription": {
+      "message": "Scratch Addons necesita el permiso de acceso al sitio para funcionar."
+   },
+   "enablePermissionsTitle": {
+      "message": "Por favor active el acceso al sitio"
+   },
+   "enabled": {
+      "description": "Used as a category name for enabled addons",
+      "message": "Activados"
+   },
+   "exploreAllAddons": {
+      "description": "Placeholder is a number. Example: explore all 80+ addons",
+      "message": "Explorar todos los $1 addons:"
+   },
+   "export": {
+      "message": "Exportar ajustes"
+   },
+   "exportAndImportSettings": {
+      "message": "Exportar e importar ajustes"
+   },
+   "exportAndImportSettingsDescription": {
+      "message": "Exportar ajustes como un archivo JSON para usarlo en otras computadoras."
+   },
+   "extensionDescription": {
+      "message": "Scratch Addons provee funciones y temas personalizables para la web scratch.mit.edu y el editor de proyectos."
+   },
+   "extensionHasUpdated": {
+      "message": "Scratch Addons se ha actualizado a la v$1"
+   },
+   "extensionName": {
+      "message": "Scratch Addons"
+   },
+   "extensionStoreDescription1": {
+      "description:": "Used in the description for the extension stores",
+      "message": "Elija entre 100+ opciones:"
+   },
+   "extensionStoreDescription2": {
+      "description": "Used in the description for the extension stores",
+      "message": "• Rápidamente lea y responda mensajes haciendo click en el ícono de la extensión.\n• Entre a juegos multijugador activos con la pestaña de juegos en la nube.\n• Embellezca cada página de la web de Scratch con el estilo 3.0 y opciones de modo oscuro y temas con colores personalizados.\n• Fácilmente abandone estudios, promueva o quite curadores, y navegue seguidores para invitarlos.\n• Maneje los proyectos mejor con la barra de búsqueda en Mis Cosas y el botón de no compartir.\n• Mejore el reproductor de proyectos con un botón de pausa, 60FPS y soporte para mando de videojuegos.\n• Haga animaciones más fácilmente con capa sobre capa (onion skinning), elección exacta de colores y búsqueda de disfraces.\n• Eleve su eficiencia con búsqueda de bloques, búsqueda en menús, cambio entre bloques, agarrar un único bloque, y copiar/pegar.\n• Manténgase ordenado con la paleta de bloques ocultándose automáticamente y las carpetas de objetos.\n• Directamente fije y congele miniaturas de proyectos a cualquier imagen o GIF.\n• Traiga de nuevo los cat blocks de April Fools.\n• Depure proyectos con logueos, monitoreo de rendimiento, y ejecución paso a paso.\n• ¡Y más con cada actualización!"
+   },
+   "extensionStoreDescription3": {
+      "description": "Used in the description for the extension stores. Do not translate \"GPL v3\" or the links.",
+      "message": "Esta extensión es software de código libre licenciado con GPL v3.\nPara contribuir o revisar el código fuente: https://github.com/ScratchAddons\nPara más información, vaya a: ScratchAddons.com"
+   },
+   "extensionStoreDescription4": {
+      "description": "Used in the description for the extension stores",
+      "message": "Este proyecto no está de ninguna manera afiliado, asociado, ni conectado oficialmente con la página web de Scratch o las organizaciones que lo mantienen."
+   },
+   "extensionUpdate": {
+      "message": "Actualización de extensión Scratch Addons"
+   },
+   "featured": {
+      "message": "Destacados"
+   },
+   "featuredNew": {
+      "description": "Used as a category name for featured new addons and updates",
+      "message": "Addons nuevos y actualizados destacados"
+   },
+   "feedback": {
+      "message": "Enviar comentarios"
+   },
+   "fileNotSelected": {
+      "message": "Por favor seleccione un archivo de ajustes."
+   },
+   "filter": {
+      "message": "Filtrar:"
+   },
+   "forEditor": {
+      "message": "Para el editor"
+   },
+   "forWebsite": {
+      "message": "Para la web"
+   },
+   "forumWarningGeneral": {
+      "message": "Mensaje de la extensión Scratch Addons: una política de Scratch prohíbe discutir acerca de extensiones de navegador, incluyendo Scratch Addons. No publicite Scratch Addons o cualquiera de sus funciones. Si encontró un bug, por favor $1."
+   },
+   "forums": {
+      "message": "Foros"
+   },
+   "forumsTooltip": {
+      "message": "Este addon se usa en los foros de discusión de Scratch."
+   },
+   "games": {
+      "message": "Juegos"
+   },
+   "import": {
+      "message": "Importar ajustes"
+   },
+   "importFailed": {
+      "message": "El archivo de ajustes es inválido. Intente de nuevo."
+   },
+   "importSuccess": {
+      "message": "Los ajustes han sido importados correctamente. Scratch Addons se actualizará."
+   },
+   "language": {
+      "message": "Idioma"
+   },
+   "libraryCredits": {
+      "message": "Ver licencias de librerías usadas"
+   },
+   "licenses": {
+      "message": "Licencias"
+   },
+   "licensesForLibrary": {
+      "message": "Licencias para librería $1"
+   },
+   "licensesTitle": {
+      "message": "Licencias - Scratch Addons"
+   },
+   "light": {
+      "message": "Claro"
+   },
+   "loading": {
+      "message": "Cargando..."
+   },
+   "messaging": {
+      "message": "Mensajes"
+   },
+   "moreSettings": {
+      "message": "Más Ajustes"
+   },
+   "muteFor": {
+      "message": "No molestar"
+   },
+   "new": {
+      "description": "Tag for addons. Singular.",
+      "message": "¡Nuevo!"
+   },
+   "newGroup": {
+      "description": "Used as a category name for new addons and updates",
+      "message": "Otros addons nuevos y actualizados"
+   },
+   "notAffiliated": {
+      "message": "Scratch Addons no está afiliado con Scratch."
+   },
+   "notifChangelog": {
+      "message": "Ver Lista de Cambios"
+   },
+   "openInNewTab": {
+      "message": "Abrir en nueva pestaña"
+   },
+   "others": {
+      "message": "Otros"
+   },
+   "permissions": {
+      "message": "Permisos"
+   },
+   "permissionsDenied": {
+      "message": "El acceso al sitio no fue activado. Pruebe de nuevo."
+   },
+   "permissionsScreenAlt": {
+      "message": "Captura de pantalla de un cuadro de diálogo para activar acceso al sitio"
+   },
+   "permissionsTitle": {
+      "message": "Permisos - Scratch Addons"
+   },
+   "popupFeatures": {
+      "message": "Funciones del Popup de la Extensión"
+   },
+   "presets": {
+      "message": "Presets"
+   },
+   "preview": {
+      "message": "Previsualización"
+   },
+   "profilesFeatures": {
+      "message": "Perfiles"
+   },
+   "projectPageFeatures": {
+      "message": "Páginas de Proyectos"
+   },
+   "quickSettings": {
+      "message": "Addons"
+   },
+   "readTheBlogPost": {
+      "description": "The placeholder is \"blog post\"",
+      "message": "Lea la $1 para mas información"
+   },
+   "recentlyUsed": {
+      "description": "Used as a category name for recently used addons",
+      "message": "Usados recientemente"
+   },
+   "recommended": {
+      "message": "Recomendado"
+   },
+   "recommendedTooltip": {
+      "message": "Esto es recomendado por Scratch Addons. ¡Pruébelo!"
+   },
+   "reportItHere": {
+      "message": "repórtelo aquí"
+   },
+   "reset": {
+      "message": "Restablecer"
+   },
+   "resetToDefault": {
+      "message": "Restablecer a ajustes predeterminados"
+   },
+   "review": {
+      "message": "Calificar la extensión"
+   },
+   "runningOnThisPage": {
+      "message": "Addons en esta pestaña"
+   },
+   "scratchAddonsSettings": {
+      "message": "ajustes de Scratch Addons"
+   },
+   "scratchAddonsTheme": {
+      "message": "Tema de Scratch Addons"
+   },
+   "scratchAddonsThemeDescription": {
+      "message": "Este ajuste le permite cambiar entre el modo claro y oscuro en esta página de configuración y el popup de la extensión."
+   },
+   "search": {
+      "message": "Buscar"
+   },
+   "searchNotFound": {
+      "message": "No se encontraron resultados. Intente diferentes palabras clave."
+   },
+   "sendFeedbackNotification": {
+      "message": "envíe comentarios"
+   },
+   "settings": {
+      "message": "Configuración"
+   },
+   "settingsTitle": {
+      "message": "Configuración - Scratch Addons"
+   },
+   "skipOpenFullSettings": {
+      "message": "Cancelar"
+   },
+   "theme": {
+      "message": "Tema:"
+   },
+   "themes": {
+      "message": "Temas"
+   },
+   "translate": {
+      "message": "Ayudar a Traducir"
+   },
+   "unmute": {
+      "message": "Desactivar No molestar"
+   },
+   "untilEnabled": {
+      "message": "Hasta que lo desactive"
+   },
+   "untilTomorrow": {
+      "message": "Hasta mañana"
+   },
+   "updated": {
+      "description": "Tag for addons with new features. Singular.",
+      "message": "Nuevas funciones"
+   },
+   "updatedWithSettings": {
+      "description": "Tag for addons with new settings. Singular.",
+      "message": "Nuevos ajustes"
+   },
+   "useBrowserSync": {
+      "message": "También puede activar las opciones de sincronización de su navegador para sincronizar sus ajustes automaticamente entre dispositivos."
+   },
+   "viewLicenses": {
+      "message": "Ver licencias de librerías"
+   },
+   "viewSettings": {
+      "message": "Ver archivo de ajustes"
+   },
+   "websiteFeatures": {
+      "message": "Funciones de la Web de Scratch"
+   },
+   "websiteThemes": {
+      "message": "Temas de la Web"
+   }
+}

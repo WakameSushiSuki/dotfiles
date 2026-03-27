@@ -1,0 +1,422 @@
+{
+   "15min": {
+      "message": "15 minut"
+   },
+   "1hour": {
+      "message": "1 uro"
+   },
+   "4hours": {
+      "message": "4 ure"
+   },
+   "8hours": {
+      "message": "8 ur"
+   },
+   "all": {
+      "message": "Vse"
+   },
+   "applySettings": {
+      "message": "Uporabi spremembe"
+   },
+   "beta": {
+      "message": "Beta"
+   },
+   "betaTooltip": {
+      "message": "Ne pozabite, da ima ta dodatek morda napake."
+   },
+   "blogPost": {
+      "message": "objavo v blogu"
+   },
+   "captureCommentConfirm": {
+      "message": "Če objavite ta komentar, bo vašemu računu lahko za nekaj časa samodejno preprečeno komentiranje. Če se to zgodi večkrat, lahko Scratcheva ekipa vaš račun blokira. Ste prepričani, da želite objaviti komentar?"
+   },
+   "captureCommentError": {
+      "description": "The placeholder is \"Browser Extension Policy\"",
+      "message": "Sporočilo je dodala razširitev Scratch Addons: vaš komentar omenja razširitev za brskalnike. Scratcheva $1 uporabnikom ne dovolijo oglaševanja razširitev, ker Scratcheva ekipa ne more zagotoviti njihove varnosti. Prosimo, da upoštevate ta pravila, tako da se izognete omembam razširitev za brskalnike, ko objavljate na Scratchu."
+   },
+   "captureCommentPolicy": {
+      "message": "Pravila o razširitvah za brskalnike"
+   },
+   "captureCommentPostAnyway": {
+      "message": "Vseeno objavi"
+   },
+   "changelog": {
+      "message": "Seznam sprememb"
+   },
+   "clickAllowDescription": {
+      "message": "Kliknite \"Dovoli\". Scratch Addons se bo ponovno naložil in bo spet deloval pravilno."
+   },
+   "close": {
+      "message": "Zapri"
+   },
+   "codeEditorFeatures": {
+      "message": "Urejevalnik kode"
+   },
+   "confirmImport": {
+      "message": "Potrdi"
+   },
+   "confirmPreset": {
+      "message": "Naloži prednastavitev in zamenjaj trenutne nastavitve dodatka?"
+   },
+   "confirmReset": {
+      "message": "Ste prepričani, da želite ponastaviti nastavitve tega dodatka?"
+   },
+   "costumeEditorFeatures": {
+      "message": "Urejevalnik videzov"
+   },
+   "creditTo": {
+      "message": "Hvala:"
+   },
+   "credits": {
+      "message": "Zasluge"
+   },
+   "danger": {
+      "message": "Nevarno"
+   },
+   "dangerTooltip": {
+      "message": "Pri uporabi bodite previdni. Prepričajte se, da razumete, kaj ta dodatek naredi, preden ga vključite."
+   },
+   "dangerWarning": {
+      "message": "Ste prepričani, da želite vključiti dodatek \"$1\"?"
+   },
+   "dark": {
+      "message": "Temna"
+   },
+   "default": {
+      "message": "Privzeto"
+   },
+   "easterEggs": {
+      "message": "Skrivni dodatki"
+   },
+   "editorFeatures": {
+      "message": "Dodatki za Scratchev urejevalnik"
+   },
+   "editorThemes": {
+      "message": "Teme za urejevalnik"
+   },
+   "enableButton": {
+      "message": "Dovoli"
+   },
+   "enableButtonDescription": {
+      "message": "Kliknite gumb za dovoljenje."
+   },
+   "enablePermissionsDescription": {
+      "message": "Scratch Addons za delovanje potrebuje dovoljenje za dostop za strani."
+   },
+   "enablePermissionsTitle": {
+      "message": "Prosimo, da omogočite dostop do strani"
+   },
+   "enabled": {
+      "description": "Used as a category name for enabled addons",
+      "message": "Vključeno"
+   },
+   "exploreAllAddons": {
+      "description": "Placeholder is a number. Example: explore all 80+ addons",
+      "message": "Razišči vseh $1 dodatkov:"
+   },
+   "export": {
+      "message": "Izvozi nastavitve"
+   },
+   "exportAndImportSettings": {
+      "message": "Izvozi in uvozi nastavitve"
+   },
+   "exportAndImportSettingsDescription": {
+      "message": "Izvozite nastavitve kot datoteko JSON za uporabo na drugih računalnikih."
+   },
+   "extensionDescription": {
+      "message": "Scratch Addons doda prilagodljive možnosti in teme za spletno stran in urejevalnik projektov scratch.mit.edu."
+   },
+   "extensionHasUpdated": {
+      "message": "Scratch Addons je posodobljen na različico $1"
+   },
+   "extensionName": {
+      "message": "Scratch Addons"
+   },
+   "extensionStoreDescription1": {
+      "description:": "Used in the description for the extension stores",
+      "message": "Izbirajte med 100+ možnostmi:"
+   },
+   "extensionStoreDescription2": {
+      "description": "Used in the description for the extension stores",
+      "message": "• Hitro preberite sporočila in odgovorite nanje s klikom na ikono razširitve.\n• Pridružite se aktivnim igram za več igralcev na zavihku z igrami v oblaku.\n• Polepšajte celotno Scratchevo spletno stran s slogom 3.0, temnim načinom in prilagodljivimi barvnimi temami.\n• Enostavno zapustite studio, povišajte ali odstranite skrbnike in povabite izbrane sledilce.\n• Upravljajte svoje projekte z iskalno vrstico v Mojih stvareh in gumbom za prenehanje deljenja.\n• Izboljšajte predvajalnik projektov z gumbom za premor, načinom 60FPS in združljivostjo z igralnimi ploščki.\n• Enostavneje ustvarjajte animacije z možnostjo \"onion skinning\", natančno izbiro barv in iskanjem videzov.\n• Hitreje programirajte z iskanjem blokov, iskanjem po spustnih menijih, zamenjavo in vlečenjem posameznih blokov ter kopiranjem in lepljenjem kode.\n• Varčno uporabite prostor s samodejnim skrivanjem palete blokov in mapami figur.\n• Kot sličico projekta izberite poljubno sliko ali GIF.\n• Mačji bloki.\n• Poiščite napake v projektu z bloki za zapisovanje, grafom učinkovitosti delovanja in izvajanje blokov po korakih.\n• Nove možnosti v vsaki posodobitvi!"
+   },
+   "extensionStoreDescription3": {
+      "description": "Used in the description for the extension stores. Do not translate \"GPL v3\" or the links.",
+      "message": "Ta razširitev je odprtokodna programska oprema z licenco GPL v3.\nZa prispevke ali ogled kode: https://github.com/ScratchAddons\nZa več informacij pojdite na: ScratchAddons.com"
+   },
+   "extensionStoreDescription4": {
+      "description": "Used in the description for the extension stores",
+      "message": "Ta projekt ni na noben način povezan s Scratchevo spletno stranjo ali z organizacijami, ki zanjo skrbijo."
+   },
+   "extensionUpdate": {
+      "message": "Posodobitev razširitve Scratch Addons"
+   },
+   "extensionUpdateImageAlt_v1_44": {
+      "message": "Posnetek zaslona, ki prikazuje dodatek Prebarvaj \"moje bloke\"."
+   },
+   "extensionUpdateInfo1_v1_44": {
+      "description": "The placeholder is \"Scratch Addons settings\".",
+      "message": "Novi dodatek \"prebarvaj 'moje bloke'\" med ustvarjanjem bloka doda možnost izbire poljubne barve. Pojdite v $1, da ga vključite."
+   },
+   "extensionUpdateInfo2_v1_44": {
+      "message": "Ta posodobitev doda tudi bloke za merjenje časa in podrobno merjenje učinkovitosti blokov v dodatku \"orodje za razhroščevanje\"."
+   },
+   "featured": {
+      "message": "Izpostavljeno"
+   },
+   "featuredNew": {
+      "description": "Used as a category name for featured new addons and updates",
+      "message": "Izpostavljeni novi dodatki in posodobitve"
+   },
+   "feedback": {
+      "message": "Povratne informacije"
+   },
+   "fileNotSelected": {
+      "message": "Izberite datoteko z nastavitvami."
+   },
+   "filter": {
+      "message": "Filtriraj:"
+   },
+   "forEditor": {
+      "message": "Za urejevalnik"
+   },
+   "forPlayer": {
+      "message": "Za predvajalnik projektov"
+   },
+   "forWebsite": {
+      "message": "Za spletno stran"
+   },
+   "forumWarning": {
+      "message": "Sporočilo je dodala razširitev Scratch Addons: prepričajte se, da lahko napako, ki jo želite prijaviti, opazite tudi, če onemogočite vse razširitve brskalnika. To naredite tako, da greste na $2 in izključite vse razširitve, tudi Scratch Addons. Če mislite, da je napako povzročil Scratch Addons, prosimo, da jo $1."
+   },
+   "forumWarningGeneral": {
+      "message": "Sporočilo razširitve Scratch Addons: Scratcheva pravila ne dovolijo pogovora o razširitvah za brskalnike, vključno s Scratch Addons. Ne oglašujte Scratch Addons ali katerekoli njegove funkcije. Če ste našli napako, prosimo, da jo $1."
+   },
+   "forums": {
+      "message": "Forumi"
+   },
+   "forumsTooltip": {
+      "message": "Ta dodatek deluje na Scratchevih forumih."
+   },
+   "games": {
+      "message": "Igre"
+   },
+   "import": {
+      "message": "Uvozi nastavitve"
+   },
+   "importFailed": {
+      "message": "Napaka v datoteki z nastavitvami. Poskusite znova."
+   },
+   "importSuccess": {
+      "message": "Nastavitve so uspešno uvožene. Scratch Addons se bo ponovno naložil."
+   },
+   "incorrectAddonImport": {
+      "message": "Izbrana datoteka je za dodatek \"$1\"."
+   },
+   "language": {
+      "message": "Jezik"
+   },
+   "libraryCredits": {
+      "message": "Ogled licenc uporabljenih knjižnic"
+   },
+   "licenses": {
+      "message": "Licence"
+   },
+   "licensesForLibrary": {
+      "message": "Licence za knjižnico $1"
+   },
+   "licensesTitle": {
+      "message": "Licence - Scratch Addons"
+   },
+   "light": {
+      "message": "Svetla"
+   },
+   "loading": {
+      "message": "Nalaganje..."
+   },
+   "messaging": {
+      "message": "Sporočila"
+   },
+   "moreSettings": {
+      "message": "Več nastavitev"
+   },
+   "muteFor": {
+      "message": "Ne moti"
+   },
+   "myList": {
+      "description": "Used as a placeholder for a list name.",
+      "message": "moj seznam"
+   },
+   "myVariable": {
+      "description": "Used as a placeholder for a variable name.",
+      "message": "moja spremenljivka"
+   },
+   "new": {
+      "description": "Tag for addons. Singular.",
+      "message": "Novo!"
+   },
+   "newGroup": {
+      "description": "Used as a category name for new addons and updates",
+      "message": "Drugi novi dodatki in posodobitve"
+   },
+   "notAffiliated": {
+      "message": "Scratch Addons ni povezan s Scratchem."
+   },
+   "notifChangelog": {
+      "message": "Seznam sprememb"
+   },
+   "openFullSettings": {
+      "message": "Odpri stran z nastavitvami"
+   },
+   "openInNewTab": {
+      "message": "Odpri v novem zavihku brskalnika"
+   },
+   "others": {
+      "message": "Drugo"
+   },
+   "permissions": {
+      "message": "Dovoljenja"
+   },
+   "permissionsDenied": {
+      "message": "Dostop do strani ni uspel. Poskusite znova."
+   },
+   "permissionsScreenAlt": {
+      "message": "Slika pogovornega okna, s katerim dovolite dostop do strani"
+   },
+   "permissionsTitle": {
+      "message": "Dovoljenja - Scratch Addons"
+   },
+   "playerFeatures": {
+      "message": "Dodatki za predvajalnik projektov"
+   },
+   "playerThemes": {
+      "message": "Teme za predvajalnik projektov"
+   },
+   "popupFeatures": {
+      "message": "Dodatki za okno razširitve"
+   },
+   "presets": {
+      "message": "Prednastavitve"
+   },
+   "preview": {
+      "message": "Predogled"
+   },
+   "profilesFeatures": {
+      "message": "Profili"
+   },
+   "projectPageFeatures": {
+      "message": "Strani projektov"
+   },
+   "quickSettings": {
+      "message": "Dodatki"
+   },
+   "readTheBlogPost": {
+      "description": "The placeholder is \"blog post\"",
+      "message": "Za več informacij preberite $1."
+   },
+   "recentlyUsed": {
+      "description": "Used as a category name for recently used addons",
+      "message": "Nedavno uporabljeno"
+   },
+   "recommended": {
+      "message": "Priporočeno"
+   },
+   "recommendedTooltip": {
+      "message": "Priporoča Scratch Addons. Preizkusite!"
+   },
+   "relatedAddons": {
+      "message": "Povezani dodatki:"
+   },
+   "relatedTo": {
+      "message": "Povezano z: $1"
+   },
+   "reportItHere": {
+      "message": "prijavite tu"
+   },
+   "reset": {
+      "message": "Ponastavi"
+   },
+   "resetToDefault": {
+      "message": "Ponastavi"
+   },
+   "review": {
+      "message": "Oceni"
+   },
+   "runningOnThisPage": {
+      "message": "Dodatki na tem zavihku"
+   },
+   "scratchAddonsSettings": {
+      "message": "nastavitve Scratch Addons"
+   },
+   "scratchAddonsTheme": {
+      "message": "Tema za Scratch Addons"
+   },
+   "scratchAddonsThemeDescription": {
+      "message": "Izberite svetlo ali temno temo za to stran z nastavitvami in okno razširitve."
+   },
+   "search": {
+      "message": "Iskanje"
+   },
+   "searchNotFound": {
+      "message": "Ni rezultatov. Lahko poskusite drugačne ključne besede?"
+   },
+   "sendFeedbackNotification": {
+      "message": "nam pošljete povratno informacijo"
+   },
+   "settings": {
+      "message": "Nastavitve"
+   },
+   "settingsPagePermission": {
+      "message": "Da vključite dodatek \"$1\", pojdite na stran z nastavitvami."
+   },
+   "settingsTitle": {
+      "message": "Nastavitve - Scratch Addons"
+   },
+   "skipOpenFullSettings": {
+      "message": "Prekliči"
+   },
+   "theme": {
+      "message": "Tema:"
+   },
+   "themes": {
+      "message": "Teme"
+   },
+   "thing": {
+      "description": "Used as a placeholder for a list item.",
+      "message": "stvar"
+   },
+   "translate": {
+      "message": "Pomagajte prevesti"
+   },
+   "unmute": {
+      "message": "Izključi možnost Ne moti"
+   },
+   "untilEnabled": {
+      "message": "Dokler ne izključim ročno"
+   },
+   "untilTomorrow": {
+      "message": "Do jutri"
+   },
+   "updated": {
+      "description": "Tag for addons with new features. Singular.",
+      "message": "Nove funkcije"
+   },
+   "updatedWithSettings": {
+      "description": "Tag for addons with new settings. Singular.",
+      "message": "Nove nastavitve"
+   },
+   "useBrowserSync": {
+      "message": "Lahko tudi vključite možnost sinhronizacije vašega brskalnika, da samodejno uporabite iste nastavitve na vseh napravah."
+   },
+   "viewLicenses": {
+      "message": "Licence knjižnic"
+   },
+   "viewSettings": {
+      "message": "Ogled datoteke z nastavitvami"
+   },
+   "websiteFeatures": {
+      "message": "Dodatki za Scratchevo spletno stran"
+   },
+   "websiteThemes": {
+      "message": "Teme za spletno stran"
+   }
+}

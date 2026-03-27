@@ -1,0 +1,23 @@
+{
+   "action": {
+   },
+   "background": {
+      "service_worker": "src/pages/background/index.js",
+      "type": "module"
+   },
+   "default_locale": "en",
+   "description": "__MSG_extensionDescription__",
+   "icons": {
+      "128": "icon-128.png"
+   },
+   "key": "MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEA1DOlR1WS/MVhLHfHvgZS2ywQCw8PdXbEWK84LtlvHT0mxdMewSmD/K0DNF+KLY4GS+frjWOSvzxPNvXwhYRfqg7OYin6t63uCCGo2noBL2YB/8swhZJG8vxugVFT7icmDVs+qn3/Dz46n2P6j9xtRqTX7PKxfvRDsyFclrlUPdYiICuCyjxOmWYDuleUDXCQVjbCOu/DaRkvpzJLdxUT9a/EwaITK5588etfSwqtXEfjJyyT12qsRLvR9p6VCRk/IZsQCxxYgvFgF2BRtiVlfAFkbYQF6hdS75HWYHXor5GENp+W+NGObioLTTdC4FCqA59uWcH7kmNliZ/vMuvdCQIDAQAB",
+   "manifest_version": 3,
+   "name": "__MSG_extensionName__",
+   "permissions": [ "activeTab", "scripting", "storage" ],
+   "update_url": "https://clients2.google.com/service/update2/crx",
+   "version": "1.0.4",
+   "web_accessible_resources": [ {
+      "matches": [ "*://*/*" ],
+      "resources": [ "assets/js/*.js", "assets/woff2/*.woff2", "assets/css/*.css", "icon-128.png", "icon-34.png" ]
+   } ]
+}

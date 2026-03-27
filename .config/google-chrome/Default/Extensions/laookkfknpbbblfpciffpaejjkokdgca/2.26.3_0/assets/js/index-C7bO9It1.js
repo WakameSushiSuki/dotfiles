@@ -1,0 +1,1 @@
+import{b as r}from"./DataSyncService-XmUy8pby.js";const{Axios:o,AxiosError:e,CanceledError:a,isCancel:s,CancelToken:t,VERSION:i,all:n,Cancel:c,isAxiosError:d,spread:l,toFormData:A,AxiosHeaders:C,HttpStatusCode:m,formToJSON:p,getAdapter:x,mergeConfig:S}=r;export{e as A,d as i};

@@ -1,0 +1,199 @@
+{
+   "checksum": "fab2790dcb1eee7d3d9a7df428267de9",
+   "roots": {
+      "bookmark_bar": {
+         "children": [ {
+            "date_added": "13343866632683938",
+            "date_last_used": "13388199495872920",
+            "guid": "43a63eef-7459-4350-9a52-1211da7e6670",
+            "id": "5",
+            "meta_info": {
+               "power_bookmark_meta": ""
+            },
+            "name": "Gmail",
+            "type": "url",
+            "url": "https://accounts.google.com/b/0/AddMailService"
+         }, {
+            "date_added": "13343866632685568",
+            "date_last_used": "13419046121573399",
+            "guid": "dd74b584-9322-47a9-83d8-89a0acb30122",
+            "id": "6",
+            "meta_info": {
+               "power_bookmark_meta": ""
+            },
+            "name": "YouTube",
+            "type": "url",
+            "url": "https://youtube.com/"
+         }, {
+            "date_added": "13347495721543488",
+            "date_last_used": "0",
+            "guid": "864a410a-f78f-4cf8-8e26-e2a4b176fc23",
+            "id": "7",
+            "meta_info": {
+               "power_bookmark_meta": ""
+            },
+            "name": "OneCompiler",
+            "type": "url",
+            "url": "https://onecompiler.com/"
+         }, {
+            "date_added": "13383360605396880",
+            "date_last_used": "13409814920177683",
+            "guid": "01a26197-1975-496b-8b44-4904ad6a0cf1",
+            "id": "8",
+            "meta_info": {
+               "power_bookmark_meta": ""
+            },
+            "name": "dis",
+            "type": "url",
+            "url": "https://docs.python.org/3/library/dis.html#opcode-NOP"
+         }, {
+            "date_added": "13384852142781873",
+            "date_last_used": "13387313264372836",
+            "guid": "888c2282-d302-4fa6-ace2-82c2fca1a944",
+            "id": "9",
+            "meta_info": {
+               "power_bookmark_meta": ""
+            },
+            "name": "CPy",
+            "type": "url",
+            "url": "https://github.com/python/cpython"
+         }, {
+            "date_added": "13386528340272632",
+            "date_last_used": "0",
+            "guid": "37616810-bd46-44fb-aa21-1922f1e7c11f",
+            "id": "10",
+            "meta_info": {
+               "power_bookmark_meta": ""
+            },
+            "name": "TCT",
+            "type": "url",
+            "url": "https://www.thecatniptimes.com/"
+         }, {
+            "date_added": "13386529041496461",
+            "date_last_used": "0",
+            "guid": "92ce5480-753c-4163-a780-f5c53ede9d73",
+            "id": "11",
+            "meta_info": {
+               "power_bookmark_meta": ""
+            },
+            "name": "cf.n",
+            "type": "url",
+            "url": "https://catfact.ninja/"
+         }, {
+            "date_added": "13387829435109304",
+            "date_last_used": "0",
+            "guid": "b3f34203-6a29-4cc4-a42a-228a04084052",
+            "id": "12",
+            "meta_info": {
+               "power_bookmark_meta": ""
+            },
+            "name": "Heming",
+            "type": "url",
+            "url": "https://hemingwayapp.com/"
+         }, {
+            "date_added": "13409524394236738",
+            "date_last_used": "0",
+            "guid": "e84b6253-6478-4477-b30b-c8ddb827906a",
+            "id": "13",
+            "meta_info": {
+               "power_bookmark_meta": ""
+            },
+            "name": "JSF-AV",
+            "type": "url",
+            "url": "https://www.stroustrup.com/JSF-AV-rules.pdf"
+         }, {
+            "date_added": "13412140430708940",
+            "date_last_used": "0",
+            "guid": "d5520f77-01c1-4da7-9b63-14f535e5161f",
+            "id": "14",
+            "meta_info": {
+               "power_bookmark_meta": ""
+            },
+            "name": "Jishou",
+            "type": "url",
+            "url": "https://jisho.org/"
+         }, {
+            "date_added": "13415954374340112",
+            "date_last_used": "0",
+            "guid": "5c17b612-a53a-458a-b800-cf0e82c6c331",
+            "id": "15",
+            "meta_info": {
+               "power_bookmark_meta": ""
+            },
+            "name": "Wacom Intuos",
+            "type": "url",
+            "url": "https://community.wacom.com/en-cl/the-top-5-drawing-tablets-under-500/"
+         }, {
+            "date_added": "13416177525164035",
+            "date_last_used": "0",
+            "guid": "ea4b5ea6-44e3-4c10-b6fd-97e780e0897c",
+            "id": "16",
+            "meta_info": {
+               "power_bookmark_meta": ""
+            },
+            "name": "compound",
+            "type": "url",
+            "url": "https://every.to/chain-of-thought/compound-engineering-how-every-codes-with-agents"
+         }, {
+            "date_added": "13416441747568052",
+            "date_last_used": "0",
+            "guid": "fbfdc2df-4735-43cf-9091-efd9695f380f",
+            "id": "17",
+            "meta_info": {
+               "power_bookmark_meta": ""
+            },
+            "name": "alpacas.zip",
+            "type": "url",
+            "url": "https://www.alpacas.zip/"
+         }, {
+            "date_added": "13416462044985367",
+            "date_last_used": "0",
+            "guid": "b1782d1b-491a-4e8f-90b4-081748cd1a4d",
+            "id": "18",
+            "meta_info": {
+               "power_bookmark_meta": ""
+            },
+            "name": "Rustpad",
+            "type": "url",
+            "url": "https://rustpad.io/"
+         } ],
+         "date_added": "13418802528762817",
+         "date_last_used": "0",
+         "date_modified": "13416462044985367",
+         "guid": "0bc5d13f-2cba-5d74-951f-3f233fe6c908",
+         "id": "1",
+         "name": "Bookmarks bar",
+         "type": "folder"
+      },
+      "other": {
+         "children": [  ],
+         "date_added": "13418802528762817",
+         "date_last_used": "0",
+         "date_modified": "0",
+         "guid": "82b081ec-3dd3-529c-8475-ab6c344590dd",
+         "id": "2",
+         "name": "Other bookmarks",
+         "type": "folder"
+      },
+      "synced": {
+         "children": [ {
+            "date_added": "13344378981689839",
+            "date_last_used": "0",
+            "guid": "01f05f86-8ef0-412e-8701-7e1afc4be6c4",
+            "id": "19",
+            "name": "Remove Chromebook Enrollment",
+            "type": "url",
+            "url": "https://alvarotrigo.com/blog/remove-enterprise-enrollment-chromebook/"
+         } ],
+         "date_added": "13418802528762817",
+         "date_last_used": "0",
+         "date_modified": "13344378981689839",
+         "guid": "4cf2e351-0e85-532b-bb37-df045d8f8d0f",
+         "id": "3",
+         "name": "Mobile bookmarks",
+         "type": "folder"
+      }
+   },
+   "sync_metadata": "CnAKUAiIgQISSiAAkgE2CjQKDmNocm9tZV9zeW5jX2JtEgU1MSFibRoSCW6FefbjTQYAEW6FefbjTQYAKUazefbjTQYA6gEMCNStks4GEOjt+5wBEgAqGE4zUlk1QVlWek45cjNQZjZWRUpONEE9PUgDEsMBCAISvgEKHFljU1RvbnZFU1B3cUNzNEwyY3JWaHY2OEw5OD0SZlo6QURxdEFaek1NU3RzMHFFVUdQY3VZWjR3WUF2b0U2TDM3SDhVSG9sUUphekJLS1JDS2pNRUtiVmw5QzVmdWFkVDdWajlKTWM0Zm12ZU9xbnpIV2J3MEo5Z0JRNUxiYzREa1E9PRgAIAAoADDYvcTA4reTAzgAQABKHG9QVmtod0JSYlY2NUtDV1IyK0lPTkhXb091OD1aAGUAAAAAEusBCBMS5gEKHGgyR2xvZFo5NzZKZ2MzeW5rNVBEQWZ4bHR0ND0SZlo6QURxdEFaemJZN0ZVcjV4VVNFWGtab3lJNWhpTFhVWVQrN2JGT05uaGhCZGc1M0lud1lINlA1THhWSTlZUHZvN0VhVmV3bE1WWU9mdDN6dGhUL0lPaFVFaGFYZjJoeGtZd0E9PRgAIAAoADDLopOa4cGCAzjWyobSvDFA1sqG0rwxShw2ZGxVOCs0Ui96bU5RVE5SME5MTGU1K2xiSmc9Wh4iHGdDdUJKdUIyVWtlc29vaUQybFdoUkFiK0tIOD1lAAAAABLtAQgREugBChxnUERQR1gwM0V2MmlTUFpvTzJTZ1ZmSVJGSXM9EmZaOkFEcXRBWnpiWTdGVXI1eFVTRVhrWm95STVoaUxmbEMyc3p2dlg5WUN1bzlxUzRZZTMzYjRYVnluSjczR0FHTk13LzV3TEJIMkFLeTgzZk9KS09RejErYUd4ZDQzRlBVbGdRPT0YACAAKAAwp47T44fzkgM48OCgjMkzQPDgoIzJM0ocbTZTbGFuRERHODFXN0xBZTVMSFEzZCtHVDlJPVogIh7/9TdjdURMeDNLb1B5NmlCQXBjT2c5dHM3Z1UyMD1lAAAAABLtAQgQEugBChxZSFYrSExLaUlSSCtweXBwbERzUFBtYVovalE9EmZaOkFEcXRBWnpiWTdGVXI1eFVTRVhrWm95STVoaUxyWnJCSUdsNUthOXdLRm1CU0VWcm0vOUlhSTdFVVRwWnVLWFNnZDRPaSsvQktpSitkR1dmU2R6TzgramI2SVY2U3EyRWhBPT0YACAAKAAw15a8va/rkgM4rPOhjsgzQKzzoY7IM0ocRHVuTlVubGlDaFlzQkl6dThDMU9ob1ZZaWVrPVogIh7/6k1DOHRRcHBkVkN5ekFhL01zcFYrQ1UyUFp6dz1ld7ANxxLsAQgMEucBChxadjJlQjdJWmhXYTJKUVNKUmFTRGZMdDV1OTg9EmZaOkFEcXRBWnpiWTdGVXI1eFVTRVhrWm95STVoaUxZMGx4dnhiVytrN0xQM3hSazZiQ21CczkwYm1abG1oWUx0WWozck44ZTI4V1dQZ0JTbk4ydzZBZHpiRi9DUGRGNC92OE1BPT0YACAAKAAw9eyGzqqyjAM45eXrwN4yQOXl68DeMkocZWJnZVhjRkZUL3VRVktaZjAxRUJQRHJLai9rPVofIh3+U256dm11L3prL1BDRzlXY2o3UFdYVkQxajE0PWWuyDrSEu0BCA8S6AEKHEtkNkZQWE9vSFFHQkZ3YlVNMnBFRGx4OHBnND0SZlo6QURxdEFaemJZN0ZVcjV4VVNFWGtab3lJNWhpTHZZUHRmSHBRTmFvUHdtME5yWk40MGo5L29TWUMwTHF5cHJCQVNQTzM4RitLQlpoZ1ZoajRPcmRUR1daNEV6bkFKS3U5MVE9PRgAIAAoADDMx8OW8OSSAzjI7e2jxzNAyO3to8czShx2bkw4SlhLYlBnZTJYcDhIVjdYcld3MHFoTkE9WiAiHv/VazZyMjY5aVZXdWRQNGF5SmI3ZHZpcGFGZDh3PWUAAAAAEsMBCAMSvgEKHG5qZ0R1ODhlQ3J2WHA4NnBEN2ZIR2NxRnA4OD0SZlo6QURxdEFaeWVnZjR6ZE1ZekJWbWhQbDhIVDJWTHQ0SlovK3IvczdsK0hKSFhrVUV3OEhDV1FvMzJBSkthaFNQOGRsbUJlTUN0UUdLSTUyNFhmSVpKZnNCcmtsWnRzWXMrOUE9PRgAIAAoADDYvcTA4reTAzgAQABKHHl6TkIwMWNuNTRBN2NSVTB1VCsvUGdtVHRVbz1aAGUAAAAAEu0BCA4S6AEKHHpuUmxLbnF0RmYwTmNoNGhMN0xtV0Z2b0xZST0SZlo6QURxdEFaemJZN0ZVcjV4VVNFWGtab3lJNWhpTFdaekVoT0ZJZ0wrNnltZXdOTlRMdE5lZ1djT0t2Wlk3bjE3ckt3QkxNYkhybFpWREVlZkRFQ0lYZ1piZ0hEcE1SV0RmRVE9PRgAIAAoADCKtuCP8PWRAzj1mp2JuTNA9ZqdibkzShxLYjlNRDFJNWRCQm5JV1p1Uzh1blo2NXZ2a2c9WiAiHv+rU1V0eDVUYnBmQTNhek9wY2xBcTJkS3RKRkdVPWWPplJbEusBCAUS5gEKHGRyMjJjY2FjeTdMcjFQUFJsUm52VzZZZklPWT0SZlo6QURxdEFaemJZN0ZVcjV4VVNFWGtab3lJNWhpTFlNRHAwVWpiM1VuQkFnT0J2YmU1T2h2UHdnYlRTbEhYVUttQ3ZYalpHZ2JDS1pXMUFJVWRlcUs0czBjSGV5ZlBwM0lUN1E9PRgAIAAoADD3zoGYjMaRAzicoeLdujFAnKHi3boxShxUTDRkUVBPQ2t1WUNjVFZiV1FUSVZrVCtySkU9Wh4iHE5ha1lTajF5ODhvQk9QSk1qVS85SXVqNnFsMD1lIjmYNhLsAQgKEucBChxybWE0T0k2a3dvamNKNWhWSXZZQkUvNlZ3eTQ9EmZaOkFEcXRBWnpiWTdGVXI1eFVTRVhrWm95STVoaUxGaGUzTDRrTHVRTy9Tdklhakg3dmYyeW8yOTFmTWdsaUNQaHUrOWpTMzEyMVFocFB5eERnR096VG9IR2MwQ3hvSk04d3FBPT0YACAAKAAwiPqS1buMjAM4sKK31NkyQLCit9TZMkocT2NmNGtjMlJ5MEZqOVVZNHBYbEI2SkpMMXV3PVofIh36dWd3Zm4zQlZjdURtMFIzSEh5bkRLWS9jQ25rPWXeJkHfEuwBCAcS5wEKHGtEM0c3Wmp6UVJycDVTdmlHMDYzMTdRV1c5dz0SZlo6QURxdEFaemJZN0ZVcjV4VVNFWGtab3lJNWhpTGF2dHg4ZXVJVHdPc2doRExCN0FhTUw2YU4vd1dTRi9iT0FOUlRyRFpiTE42bkpZSFgzeitvOEt1bmxCT0dFeDVwb0ZWTXc9PRgAIAAoADDDl8CatbmRAzjIpJ2gyDFAyKSdoMgxShx5SnpWMG5XcC84MzQxZCsxWjk1RFJQdjcrclE9Wh8iHdN4OW5kckczejE0K1E4RlJ6OUJhVUtocGRBcGM9ZfQ0ucgS7AEICxLnAQocc2gySmFXMmNLYXZnb3FONHlSaXUyWEFhZVpBPRJmWjpBRHF0QVp6Ylk3RlVyNXhVU0VYa1pveUk1aGlMTW5IUGZaTGRMemsyYnBqbUFaKy9VTW55V1lXWHZTdEVlbllwL2ljeDZNMmNMR2JKSGhUMk5JVWlmYS8rdWdva3BIMFBqZz09GAAgACgAMIye0qO+jIwDONiI4tTZMkDYiOLU2TJKHDhlaWhSRzdCMVZPQnpDV29qMGg3MkRya3pRYz1aHyId/TRuR3R5NmRleGxtbG9iOFBlS0M5T1Y5M2czTT1lyRAFGRLsAQgIEucBChxlUHNITm45REFLNSt1cG4zRzhEcGNyTjFuY0E9EmZaOkFEcXRBWnpiWTdGVXI1eFVTRVhrWm95STVoaUwxZ2hFRElCM0tVQ3lGdzNkZVBPQXRKV2I3bTIzcy9CMHhYWDUxbTFITU1aZGtibzE5MUtPRFNvNmNJNWxTMVNJUHNNd3p3PT0YACAAKAAwyujj9ZiykQM41Yn47c0yQNWJ+O3NMkocM3BMcEMxaDhlL0gwSmIxc3dleUFiQ3pGZnR3PVofIh3pUUI1ZlNPN0Y4VEF6UUg5Zm9qSE81V3p2MUdvPWWogmoxEuwBCAkS5wEKHG1MSHNrQjkzY05tTHpXaGZvRGZyNXptUlNxYz0SZlo6QURxdEFaemJZN0ZVcjV4VVNFWGtab3lJNWhpTEwyNGovZE5pRFFwR3NuVnpIdlNPbkxTWFJsOUNNbkVnc1lzdjJvejZEWGw4eFVpZWpzT1ArZXdUZzZZWDI5TUNUc2FmREE9PRgAIAAoADDJ3PzxhKeQAzi+pZS10zJAvqWUtdMyShxwWGR5MXhpL0hyWFcyYjZzVmtkbDkwTUdhYTg9Wh8iHfRLN2pGVW5venc3K2dSVlA4TjB1SUlCWHVEaFU9ZYVn7Q8S7AEIBhLnAQocQks4YTVqcStRaGdWQ0FSOWNVY2JNRWIrWUt3PRJmWjpBRHF0QVp6Ylk3RlVyNXhVU0VYa1pveUk1aGlMWkpvRFBhMCtrRXV6eExvemdWc3lPRCtBOXNhVHhyU2xxcnk1WFFXVHNZckVmK0ljNGkyRzMzMTRENGxqRFkxOVY4Lzh2Zz09GAAgACgAMKCFvJiIqJADOJyh4t26MUCcoeLdujFKHE9NcExkY3ZLekxLdEdabU52YmxnV3FyMmVCaz1aHyIdpzA2eDlEQmNUWmlZSENmRXJNMyt3WGRTczFocz1lQ/htgBLsAQgNEucBChwzL1VDUW5NY2ZjZzRLZzNsbktIQWVaakRzWEE9EmZaOkFEcXRBWnpiWTdGVXI1eFVTRVhrWm95STVoaUxZTEZMNFZOUmd6alRwbytTU3lmTTg4Y3NGWkxzSm9GYnBsWUU5b3VaOHVZQk9CMS9vdTZLZ2I5RlpJZmNuTnZPUkVhcGpBPT0YACAAKAAwgJTF1d6pkQM4/YHnqa8zQP2B56mvM0ocOTczb2hmajBvMGF3V1l5RVlEaE9JTXZDejlFPVofIh3/V0JTQlFENVI1YlRydFFlSXFiRStjK1VGbTU4PWUAAAAAEu0BCBIS6AEKHG9VQUJLNSthT051MVk2SDlxa0JnY21LLzlQYz0SZlo6QURxdEFaemJZN0ZVcjV4VVNFWGtab3lJNWhpTDlsNTJKbWExSTVRQ0V5WUJFSTREOG9sMmlGYTlOQzNyZ2VOU0ZwbUFobUJiOVlwKzAyWXFWeHgrTnpYcURieWRZcXU5M1E9PRgAIAAoADCY5oi30/OSAzi5zveVyTNAuc73lckzShxYNUJobWJDT2F1OUdWL2RiYnFldFFkZXlySlk9WiAiHv/6MlhmdHRIVy91OXEyR2dWdkF5V2xUUU1Uc2JRPWUg3qUTEqsBCAESpgEKHHl4Si82ZnZrZWNyN2twNUVRekI0dFdMcGRiRT0STlo6QURxdEFad0pOQ3NuL3FQUnNoZ0d2V1VBeERHdDZZNGZqQ2pCeU0razh6K3RsV3dvUkVTUzFiOEt6aUE2eUdNb0xVeHlEay9Lam5hZBgAIAAoADDYvcTA4reTAzgAQABKHGFSQ1dMZ2hGOWI1SW5xS0lEdnVKL2p2UWtGYz1aAGUAAAAAMAE4AA==",
+   "version": 1
+}

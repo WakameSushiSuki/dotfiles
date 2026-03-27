@@ -1,0 +1,367 @@
+{
+   "15min": {
+      "message": "15 मिनिट के लिए"
+   },
+   "1hour": {
+      "message": "1 घंटे के लिए"
+   },
+   "4hours": {
+      "message": "4 घंटे के लिए"
+   },
+   "8hours": {
+      "message": "8 घंटे के लिए"
+   },
+   "all": {
+      "message": "सब कुछ"
+   },
+   "applySettings": {
+      "message": "परिवर्तनों को लागू करें"
+   },
+   "beta": {
+      "message": "बेटा"
+   },
+   "betaTooltip": {
+      "message": "ध्यान रखें कि इस ऐडऑन में बग हो सकते हैं।"
+   },
+   "blogPost": {
+      "message": "ब्लॉग भेजा"
+   },
+   "captureCommentConfirm": {
+      "message": "इस टिप्पणी को पोस्ट करने से आपका खाता स्वचालित रूप से म्यूट हो सकता है, जिससे आपको अस्थायी रूप से टिप्पणी करने से रोका जा सकता है। लगातार म्यूट करने से आपका खाता स्क्रैच से ब्लॉक किया जा सकता है। क्या आप वाकई यह टिप्पणी पोस्ट करना चाहते हैं?"
+   },
+   "captureCommentError": {
+      "description": "The placeholder is \"Browser Extension Policy\"",
+      "message": "स्क्रैच एडॉन्स द्वारा जोड़ा गया संदेश: आपकी टिप्पणी में एक ब्राउज़र एक्सटेंशन का उल्लेख है। $1 स्क्रैचर्स से उनका विज्ञापन न करने का आग्रह किया गया है, क्योंकि स्क्रैच टीम ने सुरक्षा के लिए उनकी समीक्षा नहीं की है और संभवतः हर एक की जांच नहीं कर सकती है। कृपया स्क्रैच पर पोस्ट करते समय ब्राउज़र एक्सटेंशन के किसी भी संदर्भ से बचकर उपरोक्त नीति का पालन करें।"
+   },
+   "captureCommentPolicy": {
+      "message": "ब्राउज़र एक्सटेंशन नीति"
+   },
+   "captureCommentPostAnyway": {
+      "message": "फिर भी पोस्ट करें"
+   },
+   "changelog": {
+      "message": "बदलाव देखे"
+   },
+   "clickAllowDescription": {
+      "message": "\"अनुमति दें\" पर क्लिक करें। स्क्रैच ऐडऑन फिर से लोड होंगे और ऐडऑन फिर से सही ढंग से काम करना शुरू कर देंगे"
+   },
+   "close": {
+      "message": "बंद करे"
+   },
+   "codeEditorFeatures": {
+      "message": "कोड संपादक"
+   },
+   "confirmImport": {
+      "message": "पुष्टि करना"
+   },
+   "confirmPreset": {
+      "message": "इस प्रीसेट को लोड करें और इस ऐडऑन की वर्तमान सेटिंग्स को अधिलेखित करें?"
+   },
+   "confirmReset": {
+      "message": "क्या आप वाकई इस ऐडऑन को डिफ़ॉल्ट सेटिंग्स पर रीसेट करना चाहते हैं?"
+   },
+   "costumeEditorFeatures": {
+      "message": "पोशाक संपादक"
+   },
+   "creditTo": {
+      "message": "को श्रेय:"
+   },
+   "credits": {
+      "message": "क्रेडिट"
+   },
+   "danger": {
+      "message": "खतरनाक"
+   },
+   "dangerTooltip": {
+      "message": "सावधानी से प्रयोग करें। सक्षम करने से पहले यह अवश्य समझ लें कि यह ऐडऑन क्या करता है।"
+   },
+   "dangerWarning": {
+      "message": "क्या आप वाकई$1 ऐडऑन को सक्षम करना चाहते हैं?"
+   },
+   "dark": {
+      "message": "अँधेरा"
+   },
+   "default": {
+      "message": "पूर्व डिज़ाइन किया गया"
+   },
+   "editorFeatures": {
+      "message": "स्क्रैच संपादक सुविधाएँ"
+   },
+   "editorThemes": {
+      "message": "संपादक विषय-वस्तु"
+   },
+   "enableButton": {
+      "message": "सक्षम"
+   },
+   "enableButtonDescription": {
+      "message": "सक्षम करने के लिए बटन पर क्लिक करें."
+   },
+   "enablePermissionsDescription": {
+      "message": "स्क्रैच ऐडऑन को काम करने के लिए साइट एक्सेस अनुमति की आवश्यकता होती है।"
+   },
+   "enablePermissionsTitle": {
+      "message": "कृपया साइट एक्सेस सक्षम करें"
+   },
+   "enabled": {
+      "description": "Used as a category name for enabled addons",
+      "message": "सक्रिय"
+   },
+   "exploreAllAddons": {
+      "description": "Placeholder is a number. Example: explore all 80+ addons",
+      "message": "सभी ऐडऑन का $1अन्वेषण करें:"
+   },
+   "export": {
+      "message": "निर्यात सेटिंग्स"
+   },
+   "exportAndImportSettings": {
+      "message": "निर्यात और आयात सेटिंग्स"
+   },
+   "exportAndImportSettingsDescription": {
+      "message": "अन्य कंप्यूटरों पर उपयोग के लिए JSON फ़ाइल के रूप में सेटिंग्स निर्यात करें।"
+   },
+   "extensionHasUpdated": {
+      "message": "स्क्रैच एडॉन्स को v$1 में अपडेट कर दिया गया है"
+   },
+   "extensionName": {
+      "message": "Scratch Addons"
+   },
+   "extensionStoreDescription1": {
+      "description:": "Used in the description for the extension stores",
+      "message": "100+ विकल्पों में से चुनें:"
+   },
+   "extensionStoreDescription2": {
+      "description": "Used in the description for the extension stores",
+      "message": "• एक्सटेंशन आइकन पर क्लिक करके संदेशों को तुरंत पढ़ें और जवाब दें।\n• क्लाउड गेम्स टैब के साथ सक्रिय मल्टीप्लेयर गेम्स में कूदें\n• स्क्रैच वेबसाइट पर प्रत्येक पृष्ठ को 3.0 शैली और डार्क मोड और कस्टम रंग थीम के विकल्पों के साथ सुशोभित करें।\n• आसानी से स्टूडियो छोड़ें, क्यूरेटर को बढ़ावा दें या हटाएं, और आमंत्रित करने के लिए अनुयायियों को ब्राउज़ करें।\n• माई स्टफ सर्च बार और अनशेयर बटन के साथ प्रोजेक्ट प्रबंधन में सुधार करें।\n• पॉज़ बटन, 60FPS और गेमपैड समर्थन के साथ प्रोजेक्ट प्लेयर को बेहतर बनाएं।\n• प्याज की खाल उतारने, सटीक रंग चयन और पोशाक खोज के साथ अधिक आसानी से चेतन करें।\n• ब्लॉक सर्च, खोजने योग्य ड्रॉपडाउन, ब्लॉक स्विचिंग, सिंगल-ग्रैब और कॉपी/पेस्ट के साथ अपनी कोडिंग दक्षता को सुपरचार्ज करें।\n• ऑटो-हाइडिंग ब्लॉक पैलेट और स्प्राइट फ़ोल्डर्स के साथ साफ-सुथरा रहें।\n• किसी भी छवि या GIF पर प्रोजेक्ट थंबनेल को सीधे सेट और फ़्रीज़ करें।\n• अप्रैल फ़ूल से कैट ब्लॉक वापस लाएँ।\n• लॉगिंग, प्रदर्शन निगरानी और चरण-दर-चरण निष्पादन के साथ परियोजनाओं को डीबग करें।\n• प्रत्येक अपडेट के साथ और भी बहुत कुछ!"
+   },
+   "extensionStoreDescription3": {
+      "description": "Used in the description for the extension stores. Do not translate \"GPL v3\" or the links.",
+      "message": "यह एक्सटेंशन GPL v3 के तहत लाइसेंस प्राप्त ओपन सोर्स सॉफ़्टवेयर है।\nयोगदान देने या स्रोत कोड की जाँच करने के लिए: https://github.com/ScratchAddons\nअधिक जानकारी के लिए, यहां जाएं: ScratchAddons.com"
+   },
+   "extensionStoreDescription4": {
+      "description": "Used in the description for the extension stores",
+      "message": "यह प्रोजेक्ट स्क्रैच वेबसाइट या इसे बनाए रखने वाले संगठनों से संबद्ध, संबद्ध या किसी भी तरह से आधिकारिक तौर पर जुड़ा नहीं है।"
+   },
+   "extensionUpdate": {
+      "message": "स्क्रैच ऐडऑन एक्सटेंशन अपडेट"
+   },
+   "featured": {
+      "message": "प्रदर्शित"
+   },
+   "featuredNew": {
+      "description": "Used as a category name for featured new addons and updates",
+      "message": "विशेष रुप से प्रदर्शित नए ऐडऑन और अपडेट"
+   },
+   "feedback": {
+      "message": "प्रतिक्रिया भेजें"
+   },
+   "fileNotSelected": {
+      "message": "कृपया एक सेटिंग फ़ाइल चुनें."
+   },
+   "filter": {
+      "message": "फ़िल्टर:"
+   },
+   "forEditor": {
+      "message": "संपादक के लिए"
+   },
+   "forWebsite": {
+      "message": "वेबसाइट के लिए"
+   },
+   "forumWarningGeneral": {
+      "message": "स्क्रैच ऐडऑन एक्सटेंशन से संदेश: स्क्रैच नीति स्क्रैच ऐडऑन सहित ब्राउज़र एक्सटेंशन के बारे में चर्चा करने से रोकती है। स्क्रैच ऐडऑन या इसकी किसी भी सुविधा का विज्ञापन न करें। यदि आपको कोई बग मिले तो कृपया$1।"
+   },
+   "forums": {
+      "message": "मंचों"
+   },
+   "forumsTooltip": {
+      "message": "यह ऐडऑन स्क्रैच के चर्चा मंचों पर लागू होता है।"
+   },
+   "games": {
+      "message": "खेल"
+   },
+   "import": {
+      "message": "आयात  सेटिंग "
+   },
+   "importFailed": {
+      "message": "सेटिंग फ़ाइल अमान्य है. कृपया पुन: प्रयास करें।"
+   },
+   "importSuccess": {
+      "message": "सेटिंग्स सफलतापूर्वक आयात की गई हैं. स्क्रैच ऐडऑन पुनः लोड होंगे।"
+   },
+   "language": {
+      "message": "भाषा"
+   },
+   "libraryCredits": {
+      "message": "प्रयुक्त पुस्तकालयों के लाइसेंस देखें"
+   },
+   "licenses": {
+      "message": "लाइसेंस"
+   },
+   "licensesForLibrary": {
+      "message": "लाइसेंस के लिए लाइसेंस$1"
+   },
+   "licensesTitle": {
+      "message": "लाइसेंस - स्क्रैच ऐडऑन"
+   },
+   "light": {
+      "message": "रोशनी"
+   },
+   "loading": {
+      "message": "तय्यार हो राहा है..."
+   },
+   "messaging": {
+      "message": "संदेश"
+   },
+   "moreSettings": {
+      "message": "अधिक सेटिंग"
+   },
+   "muteFor": {
+      "message": "परेशान न करें"
+   },
+   "new": {
+      "description": "Tag for addons. Singular.",
+      "message": "नया!"
+   },
+   "newGroup": {
+      "description": "Used as a category name for new addons and updates",
+      "message": "अन्य नए ऐडऑन और अपडेट"
+   },
+   "notAffiliated": {
+      "message": "स्क्रैच ऐडऑन्स स्क्रैच से संबद्ध नहीं है।"
+   },
+   "notifChangelog": {
+      "message": "बदलाव देखे"
+   },
+   "openInNewTab": {
+      "message": "नए ब्राउज़र टैब में खोलें"
+   },
+   "others": {
+      "message": "आदि"
+   },
+   "permissions": {
+      "message": "अनुमतियां"
+   },
+   "permissionsDenied": {
+      "message": "साइट पहुंच सक्षम नहीं की जा सकी. पुनः प्रयास करें।"
+   },
+   "permissionsScreenAlt": {
+      "message": "साइट पहुंच सक्षम करने के लिए संवाद का स्क्रीनशॉट"
+   },
+   "permissionsTitle": {
+      "message": "अनुमतियाँ - स्क्रैच ऐडऑन"
+   },
+   "popupFeatures": {
+      "message": "एक्सटेंशन पॉपअप सुविधाएँ"
+   },
+   "presets": {
+      "message": "प्रीसेट"
+   },
+   "preview": {
+      "message": "पूर्व दर्शन"
+   },
+   "profilesFeatures": {
+      "message": "प्रोफाइल"
+   },
+   "projectPageFeatures": {
+      "message": "प्रोजेक्ट पेज"
+   },
+   "quickSettings": {
+      "message": "ऐड-ऑन"
+   },
+   "readTheBlogPost": {
+      "description": "The placeholder is \"blog post\"",
+      "message": "अधिक जानकारी के लिए पढ़ें $1."
+   },
+   "recentlyUsed": {
+      "description": "Used as a category name for recently used addons",
+      "message": "हाल ही में उपयोग किया गया"
+   },
+   "recommended": {
+      "message": "अनुशंसित"
+   },
+   "recommendedTooltip": {
+      "message": "स्क्रैच ऐडऑन्स द्वारा इसकी अनुशंसा की गई है। कोशिश करके देखो!"
+   },
+   "reportItHere": {
+      "message": "इसे यहां रिपोर्ट करें"
+   },
+   "reset": {
+      "message": "रीसेट"
+   },
+   "resetToDefault": {
+      "message": "डिफ़ॉल्ट सेटिंग्स पर रीसेट करें"
+   },
+   "review": {
+      "message": "समीक्षा"
+   },
+   "runningOnThisPage": {
+      "message": "इस टैब पर ऐडऑन"
+   },
+   "scratchAddonsSettings": {
+      "message": "स्क्रैच ऐडऑन सेटिंग्स "
+   },
+   "scratchAddonsTheme": {
+      "message": "स्क्रैच ऐडऑन थीम"
+   },
+   "scratchAddonsThemeDescription": {
+      "message": "यह आपको इस सेटिंग पेज और एक्सटेंशन के पॉपअप के लिए हल्के और गहरे रंग की थीम के बीच स्विच करने की अनुमति देता है।"
+   },
+   "search": {
+      "message": "ढुंडे"
+   },
+   "searchNotFound": {
+      "message": "कोई परिणाम नहीं मिला। शायद अलग-अलग कीवर्ड आज़माएँ?"
+   },
+   "sendFeedbackNotification": {
+      "message": "प्रतिक्रिया भेजें"
+   },
+   "settings": {
+      "message": "समायोजन"
+   },
+   "settingsTitle": {
+      "message": "सेटिंग्स - स्क्रैच ऐडऑन"
+   },
+   "skipOpenFullSettings": {
+      "message": "रद्द करें"
+   },
+   "theme": {
+      "message": "विषय:"
+   },
+   "themes": {
+      "message": "विषय-वस्तु"
+   },
+   "translate": {
+      "message": "अनुवाद करने में मदद करे"
+   },
+   "unmute": {
+      "message": "परेशान न करें को बंद करें"
+   },
+   "untilEnabled": {
+      "message": "जब तक बंद न हो जाए"
+   },
+   "untilTomorrow": {
+      "message": "कल तक"
+   },
+   "updated": {
+      "description": "Tag for addons with new features. Singular.",
+      "message": "नई सुविधाओं"
+   },
+   "updatedWithSettings": {
+      "description": "Tag for addons with new settings. Singular.",
+      "message": "नई सेटिंग्स"
+   },
+   "useBrowserSync": {
+      "message": "आप उपकरणों के बीच सेटिंग्स को स्वचालित रूप से सिंक्रनाइज़ करने के लिए अपने ब्राउज़र के अंतर्निहित सिंक विकल्पों को भी सक्षम कर सकते हैं।"
+   },
+   "viewLicenses": {
+      "message": "लाइब्रेरी लाइसेंस देखें"
+   },
+   "viewSettings": {
+      "message": "सेटिंग फ़ाइल देखें"
+   },
+   "websiteFeatures": {
+      "message": "स्क्रैच वेबसाइट सुविधाएँ"
+   },
+   "websiteThemes": {
+      "message": "वेबसाइट थीम्स"
+   }
+}
