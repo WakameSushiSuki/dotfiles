@@ -1,1 +1,0 @@
-import{b as s,s as c}from"./Analytics-CHMgXC4A.js";const o=new class{constructor(){this.collectionsSynced=s({})}setCollectionSynced(s){c(this.collectionsSynced,s,!0)}};export{o as b};

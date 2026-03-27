@@ -1,6 +1,0 @@
-2026/03/27-09:32:27.550 ecd Reusing MANIFEST /home/sushi/.config/google-chrome/Default/IndexedDB/https_music.youtube.com_0.indexeddb.leveldb/MANIFEST-000001
-2026/03/27-09:32:27.551 ecd Recovering log #10
-2026/03/27-09:32:27.556 ecd Reusing old log /home/sushi/.config/google-chrome/Default/IndexedDB/https_music.youtube.com_0.indexeddb.leveldb/000010.log 
-2026/03/27-10:20:28.550 ed0 Level-0 table #15: started
-2026/03/27-10:20:28.557 ed0 Level-0 table #15: 1248616 bytes OK
-2026/03/27-10:20:28.559 ed0 Delete type=0 #10

@@ -1,1 +1,0 @@
-import{e as t}from"./Analytics-CHMgXC4A.js";const s=(s,e)=>{const r=Object.keys(s);return t((()=>Object.fromEntries(r.map((t=>[t,e[t]])))))};export{s as u};

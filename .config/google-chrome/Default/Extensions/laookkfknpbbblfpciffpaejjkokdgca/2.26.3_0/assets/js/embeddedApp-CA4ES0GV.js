@@ -1,1 +1,0 @@
-import{s as e}from"./auth-D3KFZb4U.js";import{g as o}from"./index-B6IvCNwa.js";const t=()=>e().then((()=>o().tabs.create({url:"momentumdash://upgrade"}))),r=Object.freeze(Object.defineProperty({__proto__:null,openAppleUpgrade:t},Symbol.toStringTag,{value:"Module"}));export{r as e,t as o};

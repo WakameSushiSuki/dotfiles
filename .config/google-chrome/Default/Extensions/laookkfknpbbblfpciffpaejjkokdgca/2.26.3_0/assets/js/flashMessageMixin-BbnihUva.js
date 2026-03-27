@@ -1,1 +1,0 @@
-import{u as s}from"./index-B6IvCNwa.js";import{e}from"./DataSyncService-XmUy8pby.js";import{j as a}from"./Analytics-CHMgXC4A.js";const i=a({setup:()=>({flashMessageId:null}),methods:{showFlashMessage(a){this.flashMessageId&&e.$emit("flashMessage:dismiss",this.flashMessageId),this.flashMessageId=s.uuidv4(),a.id=this.flashMessageId,e.$emit("flashMessage",a)}}});export{i as f};

@@ -1,1 +1,0 @@
-import"./main-DggM1g6v.js";import"./constants-BHw6Cowa.js";import{m as e}from"./migrateLegacyUserMessageHandler-DjDVKRhf.js";import"./object-Iee7BH6k.js";chrome.runtime&&chrome.runtime.onMessage.addListener(((r,t,s)=>{if("legacyUserMigration:triggerOffscreenDocumentRequest"===r.type)return e(r.payload,s),!0}));

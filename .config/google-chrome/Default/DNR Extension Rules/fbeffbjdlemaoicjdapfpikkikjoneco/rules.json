@@ -1,1 +1,0 @@
-[{"action":{"requestHeaders":[{"header":"Referer","operation":"set","value":"https://scratch.mit.edu/"}],"type":"modifyHeaders"},"condition":{"domains":["fbeffbjdlemaoicjdapfpikkikjoneco"],"regexFilter":"^https:\\/\\/(api\\.|clouddata\\.|)scratch\\.mit\\.edu\\/.*(\\?|\\&)sareferer","resourceTypes":["xmlhttprequest"]},"id":1,"priority":1}]

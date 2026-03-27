@@ -1,2 +1,0 @@
-const __vite__mapDeps=(i,m=__vite__mapDeps,d=(m.f||(m.f=["assets/js/MotionPlugin-BbhY-Z3s.js","assets/js/style-BfiMdF_Z.js","assets/css/style-DSLH8INJ.css"])))=>i.map(i=>d[i]);
-import{_ as n}from"./style-BfiMdF_Z.js";async function i(i,o=!0){const{MotionPlugin:t}=await n((async()=>{const{MotionPlugin:n}=await import("./MotionPlugin-BbhY-Z3s.js");return{MotionPlugin:n}}),__vite__mapDeps([0,1,2]));await i.addPlugin(new t(i),o)}export{i as loadMotionPlugin};
