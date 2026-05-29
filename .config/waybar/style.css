@@ -1,14 +1,10 @@
-@define-color col-fg      rgba(225, 255, 255, 1.00);
-@define-color col-bg      rgba(12,  12,  12,  0.75);
-@define-color col-accent  rgba(200, 158, 255, 0.50);
-
 * {
 	font-family: "JetBrains Mono", "Fira Code", monospace;
-	color: @col-fg;
+	color: #ffffff;
 }
 
 .module {
-	background-color: @col-bg;
+	background-color: alpha(#06050f, 0.75);
 	margin: 2.5px;
     margin-top: 7.5px;
 	margin-bottom: 0px;
@@ -17,12 +13,13 @@
 }
 
 menu {
-    background-color: @col-bg;
+    background-color: alpha(#06050f, 0.75);
     border-radius: 10px;
 }
 
 menuitem:hover {
-    background-color: @col-accent;
+    background-color: #a18dff;
+    color: #000000;
 }
 
 .modules-left {
